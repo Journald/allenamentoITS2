@@ -1,0 +1,5910 @@
+{
+  "titolo": "Esame ITS – Cyber Security Specialist",
+  "fonte": "Domande_difficili_per_Tommaso.pdf",
+  "domande": [
+    {
+      "id": "Q001",
+      "modulo": {
+        "id": "S01",
+        "titolo": "Romano Bergami - Modulo: Sicurezza sul lavoro"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 1,
+      "fonte": {
+        "pagina": 1,
+        "numero": 2
+      },
+      "domanda": "I lavoratori secondo l’art. 43 del D.Lgs 81/2008 possono rifiutarsi di essere designati addetti per la prevenzione incendi E Pronto Soccorso (Art. 43 C. 3)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "No mai"
+        },
+        {
+          "id": "B",
+          "testo": "Si"
+        },
+        {
+          "id": "C",
+          "testo": "si ma solo per un giustificato motivo"
+        },
+        {
+          "id": "D",
+          "testo": "A seconda della classe di rischio"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q003",
+      "modulo": {
+        "id": "S02",
+        "titolo": "Daniele Di Girolamo - Orientamento finanziario"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 1,
+      "fonte": {
+        "pagina": 1,
+        "numero": 1
+      },
+      "domanda": "Immagina di avere 1.000 euro in un conto corrente in cui cui ti viene riconosciuto un interesse annuo del 2% lordo per 5 annni e durante l'anno non fai ne prelievi ne versamenti. quanto avrai sul conto corrente alla fine dei 5 anni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Più di 1.100 euro"
+        },
+        {
+          "id": "B",
+          "testo": "Meno di 1.100 euro"
+        },
+        {
+          "id": "C",
+          "testo": "Esattamente 1.000 euro"
+        },
+        {
+          "id": "D",
+          "testo": "Meno di 1.000 euro"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q004",
+      "modulo": {
+        "id": "S02",
+        "titolo": "Daniele Di Girolamo - Orientamento finanziario"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 1,
+      "fonte": {
+        "pagina": 2,
+        "numero": 5
+      },
+      "domanda": "Quando va inserita la ritenuta d'acconto nella ricevuta di prestazione occasionale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "In tutte le occasioni"
+        },
+        {
+          "id": "B",
+          "testo": "quando il soggetto committente è un soggetto in regime forfettario"
+        },
+        {
+          "id": "C",
+          "testo": "quando il soggetto che emette la ricevuta è un libero professionista"
+        },
+        {
+          "id": "D",
+          "testo": "quando il soggetto committente è un soggetto passivo con iva ad esclusione di regime forfettario"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q006",
+      "modulo": {
+        "id": "S02",
+        "titolo": "Daniele Di Girolamo - Orientamento finanziario"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 2,
+      "fonte": {
+        "pagina": 2,
+        "numero": 7
+      },
+      "domanda": "I soggetti in regime forfettario devono emettere la ritenuta d'acconto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si"
+        },
+        {
+          "id": "B",
+          "testo": "No"
+        },
+        {
+          "id": "C",
+          "testo": "Nei casi previsti dalla legge"
+        },
+        {
+          "id": "D",
+          "testo": "Nella misura fissa del 20%"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q009",
+      "modulo": {
+        "id": "S03",
+        "titolo": "Ouisem Abdellaoui: Competenze informatiche - Sistemistica Reti - Linux"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 2,
+      "fonte": {
+        "pagina": 3,
+        "numero": 1
+      },
+      "domanda": "Convertire da base 10 a base 2: 3054",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "0111 1110 1110"
+        },
+        {
+          "id": "B",
+          "testo": "1011 1110 1110"
+        },
+        {
+          "id": "C",
+          "testo": "0011 1001 0101"
+        },
+        {
+          "id": "D",
+          "testo": "0001 1010 1010"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q011",
+      "modulo": {
+        "id": "S03",
+        "titolo": "Ouisem Abdellaoui: Competenze informatiche - Sistemistica Reti - Linux"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 2,
+      "fonte": {
+        "pagina": 4,
+        "numero": 5
+      },
+      "domanda": "Quale dei seguenti numeri rappresenta in notazione numerica i permessi di lettura, scrittura ed esecuzione per il proprietario , i permessi di scrittura e lettura per il gruppo , e il permesso di lettura per altri utenti, su un file in Linux?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "654"
+        },
+        {
+          "id": "B",
+          "testo": "764"
+        },
+        {
+          "id": "C",
+          "testo": "755"
+        },
+        {
+          "id": "D",
+          "testo": "420"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q013",
+      "modulo": {
+        "id": "S04",
+        "titolo": "Federico Sciacca - Fondamenti di Excel e PowerPoint"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 2,
+      "fonte": {
+        "pagina": 6,
+        "numero": 6
+      },
+      "domanda": "Come puoi filtrare un grafico pivot senza modificare la tabella?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "usando uno slicer"
+        },
+        {
+          "id": "B",
+          "testo": "Eliminando manualmente i dati dal foglio"
+        },
+        {
+          "id": "C",
+          "testo": "Modificando direttamente l’asse del grafico"
+        },
+        {
+          "id": "D",
+          "testo": "Dicendo \"Alexa, filtra i dati per me\""
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q016",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 3,
+      "fonte": {
+        "pagina": 7,
+        "numero": 3
+      },
+      "domanda": "Qual è la direttiva europea che disciplina la NIS II ?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Regolamento 881/2029."
+        },
+        {
+          "id": "B",
+          "testo": "D.P.C.M. del 18 maggio 2022 n. 92"
+        },
+        {
+          "id": "C",
+          "testo": "D.L. 82 82/2021 del 14/06/2021"
+        },
+        {
+          "id": "D",
+          "testo": "Direttiva 2022/2555"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q018",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 3,
+      "fonte": {
+        "pagina": 8,
+        "numero": 10
+      },
+      "domanda": "Entro quanti mesi gli stati membri devono notificare alla commissione europea l’adozione della loro strategia nazionale per la cybersicurezza.",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "entro 3 mesi"
+        },
+        {
+          "id": "B",
+          "testo": "entro 9 mesi"
+        },
+        {
+          "id": "C",
+          "testo": "entro 1 anno"
+        },
+        {
+          "id": "D",
+          "testo": "entro 12 mesi"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q020",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 3,
+      "fonte": {
+        "pagina": 9,
+        "numero": 13
+      },
+      "domanda": "Domanda: Con quale atto legislativo è stata recepita nell’ordinamento giuridico italiano la direttiva 2555/2022 (NIS II)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "D.lgs 4 settembre 2024 n.138"
+        },
+        {
+          "id": "B",
+          "testo": "D.P.C.M. del 31 marzo 2017 n 131"
+        },
+        {
+          "id": "C",
+          "testo": "La NIS II non è stata ancora recepita dall’ordinamento giuridico italiano"
+        },
+        {
+          "id": "D",
+          "testo": "D.P.C.M. del 30 luglio 2020 n. 131"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q021",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 3,
+      "fonte": {
+        "pagina": 9,
+        "numero": 16
+      },
+      "domanda": "Domanda: Cos’è l’EU-CyCLONE ?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Rete europea delle organizzazioni di collegamento per le crisi informatiche"
+        },
+        {
+          "id": "B",
+          "testo": "Centro acquisti informatici per l’Unione Europea"
+        },
+        {
+          "id": "C",
+          "testo": "Gruppo di primo intervento europeo"
+        },
+        {
+          "id": "D",
+          "testo": "Gruppo di consulenza europeo"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q023",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 3,
+      "fonte": {
+        "pagina": 10,
+        "numero": 19
+      },
+      "domanda": "Domanda: Entro quale termine, i soggetti interessati trasmettano al CSIRT o, se opportuno all’autorità competente, una notifica dell’incidente che indichi una valutazione iniziale dell’incidente significativo, comprensiva della sua gravità e del suo impatto, nonché, ove disponibili, gli indicatori di compromissione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "10 ore"
+        },
+        {
+          "id": "B",
+          "testo": "72 giorni"
+        },
+        {
+          "id": "C",
+          "testo": "72 ore"
+        },
+        {
+          "id": "D",
+          "testo": "5 giorni"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q025",
+      "modulo": {
+        "id": "S05",
+        "titolo": "Milo Catarinicchia - Protezione delle reti e dei dati: Direttiva NIS II"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 4,
+      "fonte": {
+        "pagina": 11,
+        "numero": 22
+      },
+      "domanda": "Domanda: Per i fornitori di reti di distribuzione dei contenuti, un incidente è da considerarsi significativo quando:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "il servizio è indisponibile per 5 minuti"
+        },
+        {
+          "id": "B",
+          "testo": "il servizio è indisponibile per 2 giorni"
+        },
+        {
+          "id": "C",
+          "testo": "il servizio è completamente indisponibile per più di 30 minuti"
+        },
+        {
+          "id": "D",
+          "testo": "il servizio è indisponibile per un giorno"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q026",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 4,
+      "fonte": {
+        "pagina": 11,
+        "numero": 2
+      },
+      "domanda": "In quali anni venne ipotizzata la fruizione dell’informatica come servizi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Anni ‘90"
+        },
+        {
+          "id": "B",
+          "testo": "Anni ‘60"
+        },
+        {
+          "id": "C",
+          "testo": "Anni ‘70"
+        },
+        {
+          "id": "D",
+          "testo": "Anni 50"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q029",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 4,
+      "fonte": {
+        "pagina": 12,
+        "numero": 7
+      },
+      "domanda": "Quale caratteristica principale permette di ridimensionare autonomamente le risorse?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Elasticity"
+        },
+        {
+          "id": "B",
+          "testo": "On Demand"
+        },
+        {
+          "id": "C",
+          "testo": "Broad Network"
+        },
+        {
+          "id": "D",
+          "testo": "Measured Services"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q030",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 4,
+      "fonte": {
+        "pagina": 12,
+        "numero": 8
+      },
+      "domanda": "Quale caratteristica principale permette di scalare le risorse?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Elasticity"
+        },
+        {
+          "id": "B",
+          "testo": "Broad Network"
+        },
+        {
+          "id": "C",
+          "testo": "On Demand"
+        },
+        {
+          "id": "D",
+          "testo": "Resource Pooling"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q033",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 4,
+      "fonte": {
+        "pagina": 13,
+        "numero": 16
+      },
+      "domanda": "Quale tipo di servizio di elaborazione fornisce il minor controllo all’utente?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Istanza"
+        },
+        {
+          "id": "B",
+          "testo": "Container"
+        },
+        {
+          "id": "C",
+          "testo": "Serverless"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q034",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 5,
+      "fonte": {
+        "pagina": 13,
+        "numero": 17
+      },
+      "domanda": "Quale tipo di tecnologia edge è più adatta a casi d’uso di industria manifatturiera?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Applicazioni a monte"
+        },
+        {
+          "id": "B",
+          "testo": "Applicazioni a valle"
+        },
+        {
+          "id": "C",
+          "testo": "Content Delivery Network (CDN)"
+        },
+        {
+          "id": "D",
+          "testo": "Public Cloud"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q037",
+      "modulo": {
+        "id": "S06",
+        "titolo": "Milo Catarinicchia - Cloud first: rischi e opportunità"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 5,
+      "fonte": {
+        "pagina": 14,
+        "numero": 20
+      },
+      "domanda": "Qual è uno dei rischi principali della strategia repurchase?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Rischio di lock-in"
+        },
+        {
+          "id": "B",
+          "testo": "Rischio di sovradimensionamento delle risorse"
+        },
+        {
+          "id": "C",
+          "testo": "Necessità di adattamento dei processi aziendali"
+        },
+        {
+          "id": "D",
+          "testo": "Re-purchase"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q040",
+      "modulo": {
+        "id": "S07",
+        "titolo": "Milo Catarinicchia: Poteri speciali del governo: la Golden Power"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 5,
+      "fonte": {
+        "pagina": 15,
+        "numero": 5
+      },
+      "domanda": "Quale settore è stato aggiunto alla disciplina del Golden Power con il DL 21/2022?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Agricoltura."
+        },
+        {
+          "id": "B",
+          "testo": "Tecnologia 5G."
+        },
+        {
+          "id": "C",
+          "testo": "Turismo."
+        },
+        {
+          "id": "D",
+          "testo": "Educazione."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q042",
+      "modulo": {
+        "id": "S07",
+        "titolo": "Milo Catarinicchia: Poteri speciali del governo: la Golden Power"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 5,
+      "fonte": {
+        "pagina": 16,
+        "numero": 10
+      },
+      "domanda": "Quale articolo del DL 21/2012 si riferisce alla salvaguardia degli interessi pubblici relativi a sicurezza e funzionamento delle reti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Articolo 1"
+        },
+        {
+          "id": "B",
+          "testo": "Articolo 2."
+        },
+        {
+          "id": "C",
+          "testo": "Articolo 3."
+        },
+        {
+          "id": "D",
+          "testo": "Articolo 4."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q043",
+      "modulo": {
+        "id": "S10",
+        "titolo": "Luca Pisano: Architettura Europea e Nazionale di sicurezza cibernetica"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 6,
+      "fonte": {
+        "pagina": 20,
+        "numero": 2
+      },
+      "domanda": "Qual è il ruolo di CERT-EU nell'architettura di cybersicurezza europea?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Coordinare le operazioni di polizia contro gli attacchi cibernetici"
+        },
+        {
+          "id": "B",
+          "testo": "Fornire supporto alle istituzioni dell'UE in caso di incidenti di sicurezza informatica"
+        },
+        {
+          "id": "C",
+          "testo": "Creare software antivirus per l'UE"
+        },
+        {
+          "id": "D",
+          "testo": "Definire le leggi europee sulla privacy dei dati"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q046",
+      "modulo": {
+        "id": "S10",
+        "titolo": "Luca Pisano: Architettura Europea e Nazionale di sicurezza cibernetica"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 6,
+      "fonte": {
+        "pagina": 20,
+        "numero": 7
+      },
+      "domanda": "Quali tra questi standard certificabili ISO /IEC fanno riferimento alla gestione della sicurezza delle informazioni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "ISO/IEC 9000"
+        },
+        {
+          "id": "B",
+          "testo": "ISO/IEC 19000"
+        },
+        {
+          "id": "C",
+          "testo": "ISO/IEC 21000"
+        },
+        {
+          "id": "D",
+          "testo": "ISO/IEC 27000"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q048",
+      "modulo": {
+        "id": "S11",
+        "titolo": "Luca Pisano: Strategia UE per la cybersicurezza: il Cyber Security Act"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 6,
+      "fonte": {
+        "pagina": 22,
+        "numero": 3
+      },
+      "domanda": "Qual è una delle misure principali introdotte dal Cybersecurity Act?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La creazione di un sistema di certificazione di sicurezza per i prodotti ICT"
+        },
+        {
+          "id": "B",
+          "testo": "L’introduzione di nuove normative per i social media"
+        },
+        {
+          "id": "C",
+          "testo": "L’obbligo di utilizzo di firewall da parte delle aziende"
+        },
+        {
+          "id": "D",
+          "testo": "La riduzione dei costi di cyber-assicurazioni"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q049",
+      "modulo": {
+        "id": "S11",
+        "titolo": "Luca Pisano: Strategia UE per la cybersicurezza: il Cyber Security Act"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 6,
+      "fonte": {
+        "pagina": 22,
+        "numero": 4
+      },
+      "domanda": "In che anno è stato adottato il Cybersecurity Act dall'Unione Europea?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "2017"
+        },
+        {
+          "id": "B",
+          "testo": "2019"
+        },
+        {
+          "id": "C",
+          "testo": "2020"
+        },
+        {
+          "id": "D",
+          "testo": "2022"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q050",
+      "modulo": {
+        "id": "S11",
+        "titolo": "Luca Pisano: Strategia UE per la cybersicurezza: il Cyber Security Act"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 7,
+      "fonte": {
+        "pagina": 22,
+        "numero": 5
+      },
+      "domanda": "Cosa prevede il Cybersecurity Act in merito alla certificazione dei prodotti ICT?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La certificazione di tutti i prodotti ICT deve essere effettuata dalle autorità nazionali"
+        },
+        {
+          "id": "B",
+          "testo": "La creazione di un framework di certificazione volontaria per i prodotti ICT"
+        },
+        {
+          "id": "C",
+          "testo": "L’introduzione di certificati obbligatori per tutti i prodotti software"
+        },
+        {
+          "id": "D",
+          "testo": "L’esenzione dalla certificazione per le piccole e medie imprese"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q053",
+      "modulo": {
+        "id": "S12",
+        "titolo": "Massimiliano Ricci: Normative e adempimenti: Privacy: evoluzione storica, d.lgd"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 7,
+      "fonte": {
+        "pagina": 24,
+        "numero": 4
+      },
+      "domanda": "Nel rapporto tra GDPR e D.Lgs. 196/2003, come si colloca oggi il Codice privacy italiano?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Integra e coordina l’applicazione del GDPR a livello nazionale, nei limiti consentiti"
+        },
+        {
+          "id": "B",
+          "testo": "Sostituisce integralmente il GDPR sul territorio italiano"
+        },
+        {
+          "id": "C",
+          "testo": "Si applica solo ai dati di persone giuridiche"
+        },
+        {
+          "id": "D",
+          "testo": "È abrogato in toto e privo di effetti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q055",
+      "modulo": {
+        "id": "S12",
+        "titolo": "Massimiliano Ricci: Normative e adempimenti: Privacy: evoluzione storica, d.lgd"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 7,
+      "fonte": {
+        "pagina": 24,
+        "numero": 6
+      },
+      "domanda": "Qual è la finalità principale dei considerando del GDPR nel contesto dell’evoluzione normativa europea?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Chiarire il contesto interpretativo e gli obiettivi delle disposizioni"
+        },
+        {
+          "id": "B",
+          "testo": "Introdurre obblighi autonomi più vincolanti degli articoli"
+        },
+        {
+          "id": "C",
+          "testo": "Sostituire le definizioni legali degli articoli"
+        },
+        {
+          "id": "D",
+          "testo": "Indicare esclusivamente esempi di modulistica"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q057",
+      "modulo": {
+        "id": "S13",
+        "titolo": "Massimiliano Ricci: Normative e adempimenti: GDPR: i nuovi diritti con"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 7,
+      "fonte": {
+        "pagina": 26,
+        "numero": 5
+      },
+      "domanda": "Nel GDPR, il diritto di limitazione del trattamento (art. 18) comporta tipicamente che i dati:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Possano essere conservati ma non ulteriormente trattati se non in casi specifici"
+        },
+        {
+          "id": "B",
+          "testo": "Debbano essere immediatamente cancellati senza eccezioni"
+        },
+        {
+          "id": "C",
+          "testo": "Siano automaticamente anonimizzati dal provider"
+        },
+        {
+          "id": "D",
+          "testo": "Siano trasferiti al Garante per custodia"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q060",
+      "modulo": {
+        "id": "S14",
+        "titolo": "Massimiliano Ricci: Normative e adempimenti: Laboratorio pratico GDPR"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 8,
+      "fonte": {
+        "pagina": 30,
+        "numero": 19
+      },
+      "domanda": "Quando, a valle di una DPIA, permane un rischio elevato residuo non mitigabile con misure ragionevoli, quale adempimento può rendersi necessario prima di avviare il trattamento?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Consultazione preventiva dell’Autorità di controllo ai sensi dell’art. 36 GDPR"
+        },
+        {
+          "id": "B",
+          "testo": "Notifica preventiva obbligatoria di qualunque trattamento al Garante, sempre"
+        },
+        {
+          "id": "C",
+          "testo": "Cancellazione immediata del registro dei trattamenti per evitare responsabilità"
+        },
+        {
+          "id": "D",
+          "testo": "Delega automatica al responsabile del trattamento delle decisioni di rischio"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q061",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 8,
+      "fonte": {
+        "pagina": 31,
+        "numero": 1
+      },
+      "domanda": "Individua la definizione più appropriata di cyberterrorismo.",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una strategia di compromissione della sicurezza bancaria, volta ad ottenere in forma massiva le credenziali d’accesso ai conti correnti dei clienti."
+        },
+        {
+          "id": "B",
+          "testo": "Un attacco informatico volto alla rivelazione di dati sensibili e alla lesione della reputazione di un soggetto istituzionale e/o privato."
+        },
+        {
+          "id": "C",
+          "testo": "Un fenomeno ibrido che si contraddistingue per la presenza di 3 fattori: impiego di tecnologia informatica; motivazione terroristica; presenza di vincoli con uno stato."
+        },
+        {
+          "id": "D",
+          "testo": "Un fenomeno geopolitico che riguarda il contrasto tra due o più stati che ricorrono a tecnologie informatiche per compromettere le infrastrutture critiche del soggetto nemico."
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q062",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 8,
+      "fonte": {
+        "pagina": 31,
+        "numero": 2
+      },
+      "domanda": "Ai sensi del codice penale italiano, in cosa consistono le “finalità di terrorismo”?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono considerate condotte con finalità di terrorismo le condotte che, per la loro natura o contesto, possono arrecare grave danno ad un Paese o ad un’organizzazione internazionale e sono compiute allo scopo di intimidire la popolazione o costringere i poteri pubblici o un’organizzazione internazionale a compiere o astenersi dal compiere un qualsiasi atto o destabilizzare o distruggere le strutture di un Paese occidentale."
+        },
+        {
+          "id": "B",
+          "testo": "Sono considerate condotte con finalità di terrorismo le condotte che possono compromettere la sicurezza fisica del Governo, del Parlamento e della Presidenza della Repubblica."
+        },
+        {
+          "id": "C",
+          "testo": "Sono considerate condotte con finalità di terrorismo le condotte afferenti il danneggiamento del sistema mediatico del paese e dell’informazione, inclusa la diffusione di fake news."
+        },
+        {
+          "id": "D",
+          "testo": "Sono considerate condotte con finalità di terrorismo le condotte che, per la loro natura o contesto, possono arrecare grave danno ad un Paese o ad un’organizzazione internazionale e sono compiute allo scopo di intimidire la popolazione o costringere i poteri pubblici o un’organizzazione internazionale a compiere o astenersi dal compiere un qualsiasi atto o destabilizzare o distruggere le strutture di un Paese."
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q065",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 9,
+      "fonte": {
+        "pagina": 32,
+        "numero": 6
+      },
+      "domanda": "Quali sono le forme di organizzazioni islamiche radicali più forti sul web?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "ISLAMIC STATE, Al Qaeda e YPG."
+        },
+        {
+          "id": "B",
+          "testo": "Hamas e il PKK - Partito Lavoratori Kurdistan."
+        },
+        {
+          "id": "C",
+          "testo": "ISLAMIC STATE e Hezbollah."
+        },
+        {
+          "id": "D",
+          "testo": "Hezbollah e il PKK - Partito Lavoratori Kurdistan."
+        },
+        {
+          "id": "E",
+          "testo": "ISLAMIC STATE e Al Qaeda."
+        }
+      ],
+      "corretta": "E"
+    },
+    {
+      "id": "Q067",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 9,
+      "fonte": {
+        "pagina": 33,
+        "numero": 9
+      },
+      "domanda": "Cosa sono le infografiche in ambito islamista?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Rappresentazioni mediatiche di tipo restrittivo realizzate contenuti propagandistici afferenti la jihad, con particolare riguardo a significati religiosi nonché news e aggiornamenti dai territori di conflitto."
+        },
+        {
+          "id": "B",
+          "testo": "Strumenti di tipo “botnet” per accrescere il volume di una rete sociale."
+        },
+        {
+          "id": "C",
+          "testo": "Si tratta di video tutorial per la realizzazione di ordigni non convenzionali."
+        },
+        {
+          "id": "D",
+          "testo": "Rappresentazioni mediatiche di tipo divulgativo realizzate contenuti propagandistici afferenti la jihad, con particolare riguardo a significati religiosi nonché news e aggiornamenti dai territori di conflitto."
+        },
+        {
+          "id": "E",
+          "testo": "Sono dei file audio che invitano il fedele a radicalizzarsi con news e aggiornamenti dai territori di conflitto."
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q069",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 9,
+      "fonte": {
+        "pagina": 34,
+        "numero": 11
+      },
+      "domanda": "Quali sono le piattaforme utilizzate in ambito accelerazionista?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Facebook e VK."
+        },
+        {
+          "id": "B",
+          "testo": "Telegram, Signal, SimpleX."
+        },
+        {
+          "id": "C",
+          "testo": "Instagram, Facebook e X."
+        },
+        {
+          "id": "D",
+          "testo": "Telegram e Instagram."
+        },
+        {
+          "id": "E",
+          "testo": "Simplex e Mastodon"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q071",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 9,
+      "fonte": {
+        "pagina": 34,
+        "numero": 13
+      },
+      "domanda": "Quale di questi attentati ha una matrice neonazista/accelerazionista?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Attentato alle twin towers del 11 settembre 2001."
+        },
+        {
+          "id": "B",
+          "testo": "Attentato alla scuola allievi carabinieri di Fossano del 2006."
+        },
+        {
+          "id": "C",
+          "testo": "Attentato di ChristChurch in Nuova Zelanda del 15 marzo 2019."
+        },
+        {
+          "id": "D",
+          "testo": "Attentato del Bataclan, Francia, del novembre 2015."
+        },
+        {
+          "id": "E",
+          "testo": "Attentato alla sede di Charlie Hebdo."
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q073",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 10,
+      "fonte": {
+        "pagina": 35,
+        "numero": 15
+      },
+      "domanda": "In cosa consiste l’OSCAD?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un organo che opera presso il dipartimento della Pubblica sicurezza, direzione centrale della Polizia criminale, per fornire un valido supporto alle persone vittime di reati a sfondo discriminatorio (hate crime o crimini d’odio), agevolare la presentazione di denunce e favorire l’emersione di quei reati."
+        },
+        {
+          "id": "B",
+          "testo": "È l’Osservatorio contro l’estremismo espresso durante le competizioni calcistiche, con riguardo alle tifoserie che hanno una matrice politica."
+        },
+        {
+          "id": "C",
+          "testo": "È un organo che opera presso il dipartimento della Pubblica sicurezza, direzione centrale della Polizia di Prevenzione, per fornire un valido supporto alle persone vittime di reati a sfondo discriminatorio (hate crime o crimini d’odio), agevolare la presentazione di denunce e favorire l’emersione di quei reati."
+        },
+        {
+          "id": "D",
+          "testo": "È un organo di informazione stampa ufficiale del Parlamento che monitora periodicamente i reati d’odio realizzati attraverso gli strumenti informatici."
+        },
+        {
+          "id": "E",
+          "testo": "È una tecnica di contrasto ai crimini online."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q074",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 10,
+      "fonte": {
+        "pagina": 35,
+        "numero": 16
+      },
+      "domanda": "Quale organismo internazionale si occupa del monitoraggio del fenomeno dell’antisemitismo, anche online?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "ANTI DEFAMATION LEAGUE."
+        },
+        {
+          "id": "B",
+          "testo": "OSCAD."
+        },
+        {
+          "id": "C",
+          "testo": "Nato Defense College."
+        },
+        {
+          "id": "D",
+          "testo": "Consiglio di Sicurezza dell’ONU."
+        },
+        {
+          "id": "E",
+          "testo": "UNI-CRIME"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q076",
+      "modulo": {
+        "id": "S15",
+        "titolo": "Francesco Saverio Bacco - Cyber terrorismo"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 10,
+      "fonte": {
+        "pagina": 36,
+        "numero": 18
+      },
+      "domanda": "Quale di questi gruppi è riconducibile all’area antagonista?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Opposizione Studentesca d’Alternativa"
+        },
+        {
+          "id": "B",
+          "testo": "AtomWaffen Division"
+        },
+        {
+          "id": "C",
+          "testo": "Guerrieri ViVi"
+        },
+        {
+          "id": "D",
+          "testo": "CrimeThinc"
+        },
+        {
+          "id": "E",
+          "testo": "Ricercatori Senza Padroni"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q079",
+      "modulo": {
+        "id": "S17",
+        "titolo": "Paolo Balvetti - Reati contro il patrimonio: phishing, truffe online, riciclaggio e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 10,
+      "fonte": {
+        "pagina": 38,
+        "numero": 2
+      },
+      "domanda": "Quanti tipologie di carte esistono in Italia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "2"
+        },
+        {
+          "id": "B",
+          "testo": "3"
+        },
+        {
+          "id": "C",
+          "testo": "5"
+        },
+        {
+          "id": "D",
+          "testo": "1"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q081",
+      "modulo": {
+        "id": "S17",
+        "titolo": "Paolo Balvetti - Reati contro il patrimonio: phishing, truffe online, riciclaggio e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 11,
+      "fonte": {
+        "pagina": 39,
+        "numero": 7
+      },
+      "domanda": "Quanti attori sono coinvolti in una transazione con carta di debito o credito oltre al titolare della carta stessa?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "4"
+        },
+        {
+          "id": "B",
+          "testo": "7"
+        },
+        {
+          "id": "C",
+          "testo": "3"
+        },
+        {
+          "id": "D",
+          "testo": "5"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q083",
+      "modulo": {
+        "id": "S17",
+        "titolo": "Paolo Balvetti - Reati contro il patrimonio: phishing, truffe online, riciclaggio e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 11,
+      "fonte": {
+        "pagina": 39,
+        "numero": 9
+      },
+      "domanda": "Che cos’è il PAN carta?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Primary Account Number"
+        },
+        {
+          "id": "B",
+          "testo": "Personal Account Number"
+        },
+        {
+          "id": "C",
+          "testo": "Private Account Number"
+        },
+        {
+          "id": "D",
+          "testo": "Possible Account Number"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q085",
+      "modulo": {
+        "id": "S17",
+        "titolo": "Paolo Balvetti - Reati contro il patrimonio: phishing, truffe online, riciclaggio e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 11,
+      "fonte": {
+        "pagina": 39,
+        "numero": 11
+      },
+      "domanda": "Da quanti numeri è composto il BIN?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "6"
+        },
+        {
+          "id": "B",
+          "testo": "5"
+        },
+        {
+          "id": "C",
+          "testo": "7"
+        },
+        {
+          "id": "D",
+          "testo": "4"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q087",
+      "modulo": {
+        "id": "S17",
+        "titolo": "Paolo Balvetti - Reati contro il patrimonio: phishing, truffe online, riciclaggio e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 11,
+      "fonte": {
+        "pagina": 40,
+        "numero": 13
+      },
+      "domanda": "Quale traccia della banda magnetica viene utilizzata per le transazioni con carta di credito?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "2"
+        },
+        {
+          "id": "B",
+          "testo": "1"
+        },
+        {
+          "id": "C",
+          "testo": "3"
+        },
+        {
+          "id": "D",
+          "testo": "4"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q090",
+      "modulo": {
+        "id": "S18",
+        "titolo": "Roberto Giuli - Reati Informatici - Reati contro la persona attraverso i social"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 11,
+      "fonte": {
+        "pagina": 41,
+        "numero": 4
+      },
+      "domanda": "Quale articolo del codice penale individua quella che viene chiamata “sextortion”?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Art. 640 c.p."
+        },
+        {
+          "id": "B",
+          "testo": "Art. 629 c.p."
+        },
+        {
+          "id": "C",
+          "testo": "Art. 595 c.p."
+        },
+        {
+          "id": "D",
+          "testo": "Art. 609-bis c.p."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q091",
+      "modulo": {
+        "id": "S18",
+        "titolo": "Roberto Giuli - Reati Informatici - Reati contro la persona attraverso i social"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 12,
+      "fonte": {
+        "pagina": 42,
+        "numero": 5
+      },
+      "domanda": "“……Qualunque forma di pressione, aggressione, molestia, ricatto, denigrazione, diffamazione, furto d’identita’, alterazione, acquisizione illecita, manipolazione, trattamento illecito di dati personali in danno di minorenni, realizzata per via telematica….” e’ la definizione di:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Cyberbullismo"
+        },
+        {
+          "id": "B",
+          "testo": "Istigazione al suicidio"
+        },
+        {
+          "id": "C",
+          "testo": "Diffamazione aggravata"
+        },
+        {
+          "id": "D",
+          "testo": "Adescamento online"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q093",
+      "modulo": {
+        "id": "S19",
+        "titolo": "Federico Becchetti - Pedopornografia e reati contro i minori online"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 12,
+      "fonte": {
+        "pagina": 43,
+        "numero": 6
+      },
+      "domanda": "Cosa significa l'acronimo CSAM nel contesto della sicurezza online?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Child Sexual Abuse Material"
+        },
+        {
+          "id": "B",
+          "testo": "Cyber Security Analysis Method"
+        },
+        {
+          "id": "C",
+          "testo": "Centralized Social Account Monitor"
+        },
+        {
+          "id": "D",
+          "testo": "Computer System Access Management"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q095",
+      "modulo": {
+        "id": "S20",
+        "titolo": "Luigi Bovio - Angelo Giuliani - Financial Cybercrime"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 12,
+      "fonte": {
+        "pagina": 44,
+        "numero": 1
+      },
+      "domanda": "Come la digital forensics interviene in caso di crimini finanziari",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fornisce risposte adeguate in sede di verifica dell'attacco hacker"
+        },
+        {
+          "id": "B",
+          "testo": "Fornisce risposte adeguate in sede di verifica delle modalità delle operazioni finanziarie effettuate"
+        },
+        {
+          "id": "C",
+          "testo": "Fornisce risposte adeguate in sede di verifica delle modalità di impianto dei sistemi informatici"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q097",
+      "modulo": {
+        "id": "S20",
+        "titolo": "Luigi Bovio - Angelo Giuliani - Financial Cybercrime"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 12,
+      "fonte": {
+        "pagina": 44,
+        "numero": 4
+      },
+      "domanda": "Le modalità di acquisizione dei dati di uno smartphone sono differenti per quelle che riguardano i PC?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "SI"
+        },
+        {
+          "id": "B",
+          "testo": "NO"
+        },
+        {
+          "id": "C",
+          "testo": "Si equivalgono, si possono utilizzare indifferentemente i software di acquisizione"
+        },
+        {
+          "id": "D",
+          "testo": "nessuna delle precedenti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q099",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 13,
+      "fonte": {
+        "pagina": 45,
+        "numero": 1
+      },
+      "domanda": "Che cosa si intende per ABSC secondo Agid?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "strumenti di sicurezza informatica avanzati"
+        },
+        {
+          "id": "B",
+          "testo": "AGID BASIC SECURITY CONTROL"
+        },
+        {
+          "id": "C",
+          "testo": "la curva di pareto"
+        },
+        {
+          "id": "D",
+          "testo": "nessuna delle precedenti"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q103",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 13,
+      "fonte": {
+        "pagina": 46,
+        "numero": 7
+      },
+      "domanda": "Quale tra i seguenti articoli del codice penale disciplina il reato di danneggiamento di sistemi informatici o telematici?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "392"
+        },
+        {
+          "id": "B",
+          "testo": "615 bis"
+        },
+        {
+          "id": "C",
+          "testo": "420 cp"
+        },
+        {
+          "id": "D",
+          "testo": "635 bis"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q105",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 13,
+      "fonte": {
+        "pagina": 47,
+        "numero": 11
+      },
+      "domanda": "Quale tra i seguenti provvedimenti legislativi introduce il concetto di freezing dei dati?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "legge 90/2024"
+        },
+        {
+          "id": "B",
+          "testo": "dlgs 196/2003"
+        },
+        {
+          "id": "C",
+          "testo": "legge 48/2008"
+        },
+        {
+          "id": "D",
+          "testo": "nessuna delle precedenti"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q108",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 13,
+      "fonte": {
+        "pagina": 47,
+        "numero": 15
+      },
+      "domanda": "Con quale provvedimento legislativo vengono introdotti gli obblighi di cybersicurezza negli appalti pubblici?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "legge n° 547 del 1993"
+        },
+        {
+          "id": "B",
+          "testo": "legge 48/2008"
+        },
+        {
+          "id": "C",
+          "testo": "legge 90/2024"
+        },
+        {
+          "id": "D",
+          "testo": "nessuna delle precedenti"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q109",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 13,
+      "fonte": {
+        "pagina": 47,
+        "numero": 16
+      },
+      "domanda": "Quale tra i seguenti reati rientra il caso di un attacco DDOS (distribuited denial of service)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "esercizio arbitrario"
+        },
+        {
+          "id": "B",
+          "testo": "frode informatica"
+        },
+        {
+          "id": "C",
+          "testo": "estorsione cibernetica"
+        },
+        {
+          "id": "D",
+          "testo": "Danneggiamento di sistemi informatici anche di pubblica utilità"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q110",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 14,
+      "fonte": {
+        "pagina": 48,
+        "numero": 17
+      },
+      "domanda": "Quali sono ad oggi i limiti della normativa italiana in materia di reati informatici?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "la difficoltà di delimitare la scena del crimine"
+        },
+        {
+          "id": "B",
+          "testo": "l'obbligo della querela di parte sottovalutando gli interessi generali alla sicurezza informatica"
+        },
+        {
+          "id": "C",
+          "testo": "l'aterritorialità dell'autore del reato"
+        },
+        {
+          "id": "D",
+          "testo": "nessuna delle precedenti"
+        }
+      ],
+      "corretta": null,
+      "nota": "La fonte non indica una soluzione. La risposta attesa deve essere confermata dal docente."
+    },
+    {
+      "id": "Q111",
+      "modulo": {
+        "id": "S21",
+        "titolo": "Antonio Guzzo - Attacchi alle infrastrutture critiche informatizzate"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 14,
+      "fonte": {
+        "pagina": 48,
+        "numero": 18
+      },
+      "domanda": "Quali tra i seguenti articoli del cp contempla l'utilizzo dei file di log come prova informatica in fase dibattimentale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "420 cp"
+        },
+        {
+          "id": "B",
+          "testo": "615 ter cp"
+        },
+        {
+          "id": "C",
+          "testo": "392 cp"
+        },
+        {
+          "id": "D",
+          "testo": "617 quater"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q113",
+      "modulo": {
+        "id": "S22",
+        "titolo": "Tania Pellegrini -I Reati informatici - Introduzione e inquadramento giuridico del"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 14,
+      "fonte": {
+        "pagina": 48,
+        "numero": 2
+      },
+      "domanda": "Quando è stata approvata la \"Convenzione di Budapest\"?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "23 novembre 2001"
+        },
+        {
+          "id": "B",
+          "testo": "22 dicembre 1947"
+        },
+        {
+          "id": "C",
+          "testo": "19 luglio 2019"
+        },
+        {
+          "id": "D",
+          "testo": "10 dicembre 1948"
+        }
+      ],
+      "corretta": "A",
+      "nota": "Data verificata presso il Consiglio d’Europa. Fonte: coe.int/en/web/cybercrime/milestones1."
+    },
+    {
+      "id": "Q116",
+      "modulo": {
+        "id": "S22",
+        "titolo": "Tania Pellegrini -I Reati informatici - Introduzione e inquadramento giuridico del"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 14,
+      "fonte": {
+        "pagina": 50,
+        "numero": 9
+      },
+      "domanda": "Il Phisghing è una delle tecniche più utilizzate per perpetrare quale reato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il furto di identità"
+        },
+        {
+          "id": "B",
+          "testo": "La truffa"
+        },
+        {
+          "id": "C",
+          "testo": "L'accesso abusivo a sistema informatico"
+        },
+        {
+          "id": "D",
+          "testo": "L'estorsione"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q117",
+      "modulo": {
+        "id": "S23",
+        "titolo": "Tania Pellegrini - I Reati informatici - Contrasto al cyber-crime: il ruolo della"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 15,
+      "fonte": {
+        "pagina": 50,
+        "numero": 2
+      },
+      "domanda": "Quanti sono i Centri Operativi per la Sicurezza Cibernetica e quante le Sezioni Operative per la Sicurezza Cibernetica sul territorio nazionale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "18 Centri Operativi e 82 Sezioni Operative per la Sicurezza Cibernetica"
+        },
+        {
+          "id": "B",
+          "testo": "20 Compartimenti regionali e 80 Sezioni provinciali"
+        },
+        {
+          "id": "C",
+          "testo": "Nella totalità sono distribuiti sul territorio nazionale 100 Centri Operativi per la Sicurezza Cibernetica"
+        },
+        {
+          "id": "D",
+          "testo": "20 Centri Operativi e 80 Sezioni Operative per la Sicurezza Cibernetica"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q119",
+      "modulo": {
+        "id": "S23",
+        "titolo": "Tania Pellegrini - I Reati informatici - Contrasto al cyber-crime: il ruolo della"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 15,
+      "fonte": {
+        "pagina": 51,
+        "numero": 4
+      },
+      "domanda": "Quale funzione ha la piattaforma SINC3?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Consente lo scambio di informazioni e rapidi interventi sulle realtà colpite da attacchi informatici tra il C.N.A.I.P.I.C. e gli uffici territoriali della Specialità"
+        },
+        {
+          "id": "B",
+          "testo": "Favorisce il flusso di informazioni tra il C.N.A.I.P.I.C. e Interpol"
+        },
+        {
+          "id": "C",
+          "testo": "La piattaforma viene utilizzata dalle PMI per ottimizzare i loro standard di sicurezza nell’infrastruttura informatica"
+        },
+        {
+          "id": "D",
+          "testo": "La piattaforma ha la funzione di condividere le informazioni relative agli attacchi informatici tra le Forze di Polizia e l’Autorità Giudiziaria."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q121",
+      "modulo": {
+        "id": "S23",
+        "titolo": "Tania Pellegrini - I Reati informatici - Contrasto al cyber-crime: il ruolo della"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 15,
+      "fonte": {
+        "pagina": 52,
+        "numero": 8
+      },
+      "domanda": "Il Decreto Legge 105/2019 cosa ha istituito?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il Perimetro di Sicurezza Nazionale Cibernetica;"
+        },
+        {
+          "id": "B",
+          "testo": "L’Agenzia per la Cybersicurezza Nazionale"
+        },
+        {
+          "id": "C",
+          "testo": "Il Comitato Interministeriale per la Sicurezza della Repubblica;"
+        },
+        {
+          "id": "D",
+          "testo": "Il Comando delle operazioni in rete del Ministero della Difesa."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q123",
+      "modulo": {
+        "id": "S23",
+        "titolo": "Tania Pellegrini - I Reati informatici - Contrasto al cyber-crime: il ruolo della"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 15,
+      "fonte": {
+        "pagina": 52,
+        "numero": 10
+      },
+      "domanda": "Quale è la legge di riferimento per il bullismo e cyberbullismo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Legge 29 maggio 2017 n.71"
+        },
+        {
+          "id": "B",
+          "testo": "Legge 19 luglio 2019, n. 69"
+        },
+        {
+          "id": "C",
+          "testo": "Legge 27 settembre 2021, n. 134"
+        },
+        {
+          "id": "D",
+          "testo": "Legge 17 aprile 2015 n. 43"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q124",
+      "modulo": {
+        "id": "S24",
+        "titolo": "Paolo Primiani - I Reati informatici - Reato di intrusione informatica"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 16,
+      "fonte": {
+        "pagina": 52,
+        "numero": 1
+      },
+      "domanda": "Cosa si intende per Sicurezza Informatica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L’esecuzione di una serie di attività tecniche utili a rendere un sistema sicuro;"
+        },
+        {
+          "id": "B",
+          "testo": "La predisposizione di azioni tecniche e sociali volte a proteggere i dati contenuti in un sistema informatico;"
+        },
+        {
+          "id": "C",
+          "testo": "La predisposizione di tutte quelle azioni tecniche, personali e sociali messe in atto per la salvaguardia dei sistemi informatici, i dati in esso contenuti, per la sicurezza fisica degli utilizzatori da potenziali rischi e/o violazioni;"
+        },
+        {
+          "id": "D",
+          "testo": "La predisposizione di tutte quelle azioni tecniche e personali messe in atto per la salvaguardia dei sistemi informatici, i dati in esso contenuti, per la sicurezza fisica degli utilizzatori da potenziali rischi e/o violazioni"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q126",
+      "modulo": {
+        "id": "S24",
+        "titolo": "Paolo Primiani - I Reati informatici - Reato di intrusione informatica"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 16,
+      "fonte": {
+        "pagina": 54,
+        "numero": 9
+      },
+      "domanda": "Differenza tra Delitti e Contravvenzioni",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il delitto è un reato la contravvenzione è una violazione sanzionata esclusivamente dai vigili urbani o dalla polizia stradale;"
+        },
+        {
+          "id": "B",
+          "testo": "La contravvenzione è un reato gravissimo punibile con la reclusione il delitto è un reato meno grave punibile con l’ammenda;"
+        },
+        {
+          "id": "C",
+          "testo": "Il delitto è un reato grave punibile con la reclusione, la contravvenzione è un reato meno grave punibile con l’ammenda"
+        },
+        {
+          "id": "D",
+          "testo": "Sia il delitto che la contravvenzione sono reati gravi."
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q129",
+      "modulo": {
+        "id": "S25",
+        "titolo": "Paolo Pellicella - Sicurezza delle reti- Attacchi alla disponibilità delle reti: DDOS"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 16,
+      "fonte": {
+        "pagina": 55,
+        "numero": 9
+      },
+      "domanda": "Quale caratteristica rende gli attacchi DDoS a livello applicativo particolarmente insidiosi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Richiedono grande quantità di banda"
+        },
+        {
+          "id": "B",
+          "testo": "Colpiscono solo dispositivi hardware"
+        },
+        {
+          "id": "C",
+          "testo": "Simulano traffico legittimo"
+        },
+        {
+          "id": "D",
+          "testo": "Sono facilmente rilevabili dai firewall"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q131",
+      "modulo": {
+        "id": "S26",
+        "titolo": "Paolo Pellicella -Sicurezza delle reti - Attacchi alla riservatezza e integrità delle"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 17,
+      "fonte": {
+        "pagina": 56,
+        "numero": 3
+      },
+      "domanda": "Cosa si intende per “double extortion” nei ransomware moderni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Doppio pagamento in criptovaluta"
+        },
+        {
+          "id": "B",
+          "testo": "Cifratura ripetuta dei dati"
+        },
+        {
+          "id": "C",
+          "testo": "Esfiltrazione dei dati prima della cifratura"
+        },
+        {
+          "id": "D",
+          "testo": "Attacco contemporaneo a due sistemi"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q133",
+      "modulo": {
+        "id": "S26",
+        "titolo": "Paolo Pellicella -Sicurezza delle reti - Attacchi alla riservatezza e integrità delle"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 17,
+      "fonte": {
+        "pagina": 57,
+        "numero": 9
+      },
+      "domanda": "Secondo il GDPR, entro quanto tempo deve essere notificato un data breach all’autorità di controllo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "24 ore"
+        },
+        {
+          "id": "B",
+          "testo": "48 ore"
+        },
+        {
+          "id": "C",
+          "testo": "72 ore"
+        },
+        {
+          "id": "D",
+          "testo": "7 giorni"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q136",
+      "modulo": {
+        "id": "S27",
+        "titolo": "Andrea Franzil - Sicurezza delle reti- Tecniche di anonimizzazione: VPN, proxy,"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 17,
+      "fonte": {
+        "pagina": 59,
+        "numero": 9
+      },
+      "domanda": "Qual è una differenza tra I2P e TOR?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "TOR è illegale"
+        },
+        {
+          "id": "B",
+          "testo": "I2P usa tunnel bidirezionali"
+        },
+        {
+          "id": "C",
+          "testo": "I2P non ha exit node"
+        },
+        {
+          "id": "D",
+          "testo": "TOR è più privato"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q137",
+      "modulo": {
+        "id": "S27",
+        "titolo": "Andrea Franzil - Sicurezza delle reti- Tecniche di anonimizzazione: VPN, proxy,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 17,
+      "fonte": {
+        "pagina": 59,
+        "numero": 10
+      },
+      "domanda": "Quale di questi protocolli è considerato il più moderno e performante?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "PPTP"
+        },
+        {
+          "id": "B",
+          "testo": "L2TP"
+        },
+        {
+          "id": "C",
+          "testo": "WireGuard"
+        },
+        {
+          "id": "D",
+          "testo": "IPSec"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q139",
+      "modulo": {
+        "id": "S28",
+        "titolo": "Pellicella- Principi di crittografia e crittanalisi-Applicazioni della crittografia:"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 18,
+      "fonte": {
+        "pagina": 60,
+        "numero": 6
+      },
+      "domanda": "Qual è il vantaggio principale di firmare l’hash di un documento anziché il documento intero?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Maggiore confidenzialità"
+        },
+        {
+          "id": "B",
+          "testo": "Riduzione della dimensione del documento"
+        },
+        {
+          "id": "C",
+          "testo": "Non ripudio"
+        },
+        {
+          "id": "D",
+          "testo": "Efficienza e sicurezza"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q141",
+      "modulo": {
+        "id": "S28",
+        "titolo": "Pellicella- Principi di crittografia e crittanalisi-Applicazioni della crittografia:"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 18,
+      "fonte": {
+        "pagina": 60,
+        "numero": 8
+      },
+      "domanda": "In quale tra le seguenti applicazioni si utilizza la blockchain per garantire trasparenza e tracciabilità?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Firma digitale"
+        },
+        {
+          "id": "B",
+          "testo": "HMAC"
+        },
+        {
+          "id": "C",
+          "testo": "Steganografia"
+        },
+        {
+          "id": "D",
+          "testo": "Supply chain"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q143",
+      "modulo": {
+        "id": "S29",
+        "titolo": "Massimiliano Paolozzi- Sicurezza delle reti - Dispositivi di sicurezza e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 18,
+      "fonte": {
+        "pagina": 61,
+        "numero": 2
+      },
+      "domanda": "Quali sono i tipi di approcci utilizzati da un IPS per prevenire gli attacchi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Basato su firme e basato su comportamento"
+        },
+        {
+          "id": "B",
+          "testo": "Filtraggio dei pacchetti e crittografia dei dati"
+        },
+        {
+          "id": "C",
+          "testo": "Autenticazione degli utenti e crittografia dei dati"
+        },
+        {
+          "id": "D",
+          "testo": "Analisi dei log e rilevamento delle vulnerabilità"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q145",
+      "modulo": {
+        "id": "S29",
+        "titolo": "Massimiliano Paolozzi- Sicurezza delle reti - Dispositivi di sicurezza e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 18,
+      "fonte": {
+        "pagina": 62,
+        "numero": 8
+      },
+      "domanda": "Come funziona il Web Filtering o URL Filtering?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Analizza il contenuto dei siti web in tempo reale per identificare minacce potenziali."
+        },
+        {
+          "id": "B",
+          "testo": "Filtra il traffico di rete in base agli indirizzi IP di origine e di destinazione"
+        },
+        {
+          "id": "C",
+          "testo": "Utilizza algoritmi di crittografia per proteggere le comunicazioni web"
+        },
+        {
+          "id": "D",
+          "testo": "Si basa solo su liste statiche di URL bloccati"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q148",
+      "modulo": {
+        "id": "S30",
+        "titolo": "Antonio Guzzo - Architettura di una rete difensibile"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 19,
+      "fonte": {
+        "pagina": 64,
+        "numero": 13
+      },
+      "domanda": "Gli IOC (Indicatori di compromissione) presenti nella cyber kill chain si dividono in?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "elastici, fondamentali e comportamentali"
+        },
+        {
+          "id": "B",
+          "testo": "fondamentali e atomici"
+        },
+        {
+          "id": "C",
+          "testo": "atomici, computed e comportamentali"
+        },
+        {
+          "id": "D",
+          "testo": "relazionali e fondamentali"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q150",
+      "modulo": {
+        "id": "S30",
+        "titolo": "Antonio Guzzo - Architettura di una rete difensibile"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 19,
+      "fonte": {
+        "pagina": 65,
+        "numero": 17
+      },
+      "domanda": "In che anno viene pubblicato il primo cyber security framework nazionale in italia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "2010"
+        },
+        {
+          "id": "B",
+          "testo": "2001"
+        },
+        {
+          "id": "C",
+          "testo": "2015"
+        },
+        {
+          "id": "D",
+          "testo": "2022"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q152",
+      "modulo": {
+        "id": "S32",
+        "titolo": "Andrea Carnimeo - Sicurezza del software e del web- attacchi zero day"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 19,
+      "fonte": {
+        "pagina": 67,
+        "numero": 1
+      },
+      "domanda": "Cosa è la Cyber Kill Chain ?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La descrizione teorica di come un attacco può avvenire in fasi successive"
+        },
+        {
+          "id": "B",
+          "testo": "La indicazione di come si analizzano i pacchetti di rete"
+        },
+        {
+          "id": "C",
+          "testo": "La descrizione della metodologia con cui si calcola il rischio informatico"
+        },
+        {
+          "id": "D",
+          "testo": "La descrizione teorica di come si risponde ad un attacco"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q153",
+      "modulo": {
+        "id": "S33",
+        "titolo": "Christian Falliano - Sicurezza del software e del web- Cyber threat intelligence e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 19,
+      "fonte": {
+        "pagina": 69,
+        "numero": 4
+      },
+      "domanda": "Qual è uno strumento usato per l’OSINT?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Maltego"
+        },
+        {
+          "id": "B",
+          "testo": "Wireshark"
+        },
+        {
+          "id": "C",
+          "testo": "RansomEXX"
+        },
+        {
+          "id": "D",
+          "testo": "veracrypt"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q155",
+      "modulo": {
+        "id": "S35",
+        "titolo": "Emanuele Di Cintio- Incident Response-DFIR: digital forensics ed incident"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 20,
+      "fonte": {
+        "pagina": 73,
+        "numero": 1
+      },
+      "domanda": "Quale è l’ordine corretto delle 6 fasi di un processo in un Incident Response",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Preparation, Identification, Containment, Eradication, Recovery, Lesson Learned"
+        },
+        {
+          "id": "B",
+          "testo": "Preparation, Eradication, Recovery, Lesson Learned, Identification, Containment"
+        },
+        {
+          "id": "C",
+          "testo": "Recovery, Preparation, Identification, Containment, Eradication, Lesson Learned"
+        },
+        {
+          "id": "D",
+          "testo": "Lesson Learned, Containment, Eradication, Recovery, Preparation, Identification"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q157",
+      "modulo": {
+        "id": "S35",
+        "titolo": "Emanuele Di Cintio- Incident Response-DFIR: digital forensics ed incident"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 20,
+      "fonte": {
+        "pagina": 73,
+        "numero": 3
+      },
+      "domanda": "Negare all’attaccante l’accesso all’infrastruttura a quale delle sei fasi di un processo in un Incident Response potrebbe essere attribuita ?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Preparation"
+        },
+        {
+          "id": "B",
+          "testo": "Lesson Learned"
+        },
+        {
+          "id": "C",
+          "testo": "Recovery"
+        },
+        {
+          "id": "D",
+          "testo": "Eradication"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q158",
+      "modulo": {
+        "id": "S35",
+        "titolo": "Emanuele Di Cintio- Incident Response-DFIR: digital forensics ed incident"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 20,
+      "fonte": {
+        "pagina": 73,
+        "numero": 4
+      },
+      "domanda": "Con la memory analysis che tipologia di compromissione potremmo rilevare?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Malware attivo"
+        },
+        {
+          "id": "B",
+          "testo": "Malware dormiente"
+        },
+        {
+          "id": "C",
+          "testo": "Nessuna"
+        },
+        {
+          "id": "D",
+          "testo": "Living off the land (LoLbin)"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q160",
+      "modulo": {
+        "id": "S35",
+        "titolo": "Emanuele Di Cintio- Incident Response-DFIR: digital forensics ed incident"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 20,
+      "fonte": {
+        "pagina": 74,
+        "numero": 6
+      },
+      "domanda": "Perché le credenziali di dominio vengono salvate nella cache della workstation alla quale si sta accedendo",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per consentire l’accesso alla workstation anche quando il domain controller non è accessibile"
+        },
+        {
+          "id": "B",
+          "testo": "Perché la workstation è stata vittima di un intrusione"
+        },
+        {
+          "id": "C",
+          "testo": "Per velocizzare le prestazioni della workstation"
+        },
+        {
+          "id": "D",
+          "testo": "Per una configurazione errata del domain controller"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q163",
+      "modulo": {
+        "id": "S37",
+        "titolo": "Federico Pereno - Incident Response-Memory forensics"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 21,
+      "fonte": {
+        "pagina": 77,
+        "numero": 1
+      },
+      "domanda": "Quali di questi non è un programma per l’acquisizione della RAM?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Winpmem"
+        },
+        {
+          "id": "B",
+          "testo": "Volatility"
+        },
+        {
+          "id": "C",
+          "testo": "FTK Imager"
+        },
+        {
+          "id": "D",
+          "testo": "DumpIt"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q165",
+      "modulo": {
+        "id": "S37",
+        "titolo": "Federico Pereno - Incident Response-Memory forensics"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 21,
+      "fonte": {
+        "pagina": 78,
+        "numero": 3
+      },
+      "domanda": "Come posso ottenere la RAM di una macchina virtuale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Utilizzando FTK Imager all’interno della macchina virtuale"
+        },
+        {
+          "id": "B",
+          "testo": "Mettendo in sospensione la macchina virtuale"
+        },
+        {
+          "id": "C",
+          "testo": "Facendo uno snapshot della macchina virtuale"
+        },
+        {
+          "id": "D",
+          "testo": "Tutte le risposte precedenti"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q166",
+      "modulo": {
+        "id": "S37",
+        "titolo": "Federico Pereno - Incident Response-Memory forensics"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 21,
+      "fonte": {
+        "pagina": 78,
+        "numero": 4
+      },
+      "domanda": "Che tipologia di dati posso recuperare da un RAM dump con Photorec?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I processi in esecuzione"
+        },
+        {
+          "id": "B",
+          "testo": "Un’immagine recentemente acceduta"
+        },
+        {
+          "id": "C",
+          "testo": "Le connessioni di rete attive sul sistema"
+        },
+        {
+          "id": "D",
+          "testo": "I comandi digitati"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q169",
+      "modulo": {
+        "id": "S37",
+        "titolo": "Federico Pereno - Incident Response-Memory forensics"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 21,
+      "fonte": {
+        "pagina": 78,
+        "numero": 7
+      },
+      "domanda": "Quale di questi può essere indice di injection di codice?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sezioni di memoria marcate come Execute_Readwrite"
+        },
+        {
+          "id": "B",
+          "testo": "Sezioni di memoria contrassegnate “eseguibili” e non mappate sul disco"
+        },
+        {
+          "id": "C",
+          "testo": "Entrambe le precedenti"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q171",
+      "modulo": {
+        "id": "S37",
+        "titolo": "Federico Pereno - Incident Response-Memory forensics"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 21,
+      "fonte": {
+        "pagina": 79,
+        "numero": 10
+      },
+      "domanda": "Come riesce Volatility2 ad interpretare i dati presenti in un RAM dump dalle differenti versioni di un sistema operativo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Tramite il profilo inserito"
+        },
+        {
+          "id": "B",
+          "testo": "Leggendo i metadati presenti nei primi 128 byte della RAM"
+        },
+        {
+          "id": "C",
+          "testo": "Tutti i sistemi operativi memorizzano i dati in RAM nello stesso modo"
+        },
+        {
+          "id": "D",
+          "testo": "Effettua un’analisi del RAM dump prima di eseguire ogni plugin"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q173",
+      "modulo": {
+        "id": "S38",
+        "titolo": "Enrico Corsetti - Tecnologie distribuite e blockchain-Cryptoasset: caratteristiche,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 22,
+      "fonte": {
+        "pagina": 80,
+        "numero": 4
+      },
+      "domanda": "tutte le transazioni sono visibili a tutti i partecipanti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si"
+        },
+        {
+          "id": "B",
+          "testo": "no"
+        },
+        {
+          "id": "C",
+          "testo": "solo ai mainer"
+        },
+        {
+          "id": "D",
+          "testo": "solo ai recenti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q175",
+      "modulo": {
+        "id": "S38",
+        "titolo": "Enrico Corsetti - Tecnologie distribuite e blockchain-Cryptoasset: caratteristiche,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 22,
+      "fonte": {
+        "pagina": 80,
+        "numero": 8
+      },
+      "domanda": "COSA è L'HASH DI UN BLOCCO?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "IL SUO IDENTIFICATIVO UNIVOCO"
+        },
+        {
+          "id": "B",
+          "testo": "L'IDENTIFICATIVO DEL BLOCCO PRECEDENTE"
+        },
+        {
+          "id": "C",
+          "testo": "LA CODIFICA DEL SUO CONTENUTO"
+        },
+        {
+          "id": "D",
+          "testo": "LA CHIAVE PUBBLICA DEL BLOCCO"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q177",
+      "modulo": {
+        "id": "S39",
+        "titolo": "Silvano Piergrossi - Tecnologie distribuite e blockchain-Tecniche criptografiche"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 22,
+      "fonte": {
+        "pagina": 81,
+        "numero": 4
+      },
+      "domanda": "Una DApp è composta almeno da:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Unicamente da smart-contract;"
+        },
+        {
+          "id": "B",
+          "testo": "Unicamente da un interfaccia web ;"
+        },
+        {
+          "id": "C",
+          "testo": "Contratti intelligenti su blockchain e un'interfaccia utente frontend web;"
+        },
+        {
+          "id": "D",
+          "testo": "Metamask e rabby wallet;"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q180",
+      "modulo": {
+        "id": "S39",
+        "titolo": "Silvano Piergrossi - Tecnologie distribuite e blockchain-Tecniche criptografiche"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 22,
+      "fonte": {
+        "pagina": 82,
+        "numero": 10
+      },
+      "domanda": "Uno smart-contract?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Non può essere eseguito sulla blockchain di Ethereum;"
+        },
+        {
+          "id": "B",
+          "testo": "può avviare una transazione;"
+        },
+        {
+          "id": "C",
+          "testo": "non dispone di una chiave privata ;"
+        },
+        {
+          "id": "D",
+          "testo": "dispone di una chiave privata ;"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q181",
+      "modulo": {
+        "id": "S40",
+        "titolo": "Federico Pereno - Principi di crittografia e crittanalisi- Attacchi alle password"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 23,
+      "fonte": {
+        "pagina": 83,
+        "numero": 1
+      },
+      "domanda": "Che tipo di attacco alle password viene vanificato dall’utilizzo di password e salt?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Un brute force attack"
+        },
+        {
+          "id": "B",
+          "testo": "Un Rainbow table attack"
+        },
+        {
+          "id": "C",
+          "testo": "Un attacco tramite phishing"
+        },
+        {
+          "id": "D",
+          "testo": "Un attacco a dizionario"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q183",
+      "modulo": {
+        "id": "S40",
+        "titolo": "Federico Pereno - Principi di crittografia e crittanalisi- Attacchi alle password"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 23,
+      "fonte": {
+        "pagina": 83,
+        "numero": 3
+      },
+      "domanda": "Quale debolezza viene sfruttata negli attacchi Password Spray?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L’utilizzo di password deboli"
+        },
+        {
+          "id": "B",
+          "testo": "Il riciclo delle password"
+        },
+        {
+          "id": "C",
+          "testo": "La debolezza dell’algoritmo di hashing"
+        },
+        {
+          "id": "D",
+          "testo": "Il mancato utilizzo di salted password"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q185",
+      "modulo": {
+        "id": "S40",
+        "titolo": "Federico Pereno - Principi di crittografia e crittanalisi- Attacchi alle password"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 23,
+      "fonte": {
+        "pagina": 83,
+        "numero": 5
+      },
+      "domanda": "Qual è il processo di un sistema Windows che tiene in memoria l’hash delle password digitate?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "svchost.exe"
+        },
+        {
+          "id": "B",
+          "testo": "login.exe"
+        },
+        {
+          "id": "C",
+          "testo": "winit.exe"
+        },
+        {
+          "id": "D",
+          "testo": "lsass.exe"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q187",
+      "modulo": {
+        "id": "S40",
+        "titolo": "Federico Pereno - Principi di crittografia e crittanalisi- Attacchi alle password"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 23,
+      "fonte": {
+        "pagina": 84,
+        "numero": 7
+      },
+      "domanda": "Quale di queste non è una tecnica di social engineering?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lo shoulder surfing"
+        },
+        {
+          "id": "B",
+          "testo": "Il phishing"
+        },
+        {
+          "id": "C",
+          "testo": "Il Password Spray"
+        },
+        {
+          "id": "D",
+          "testo": "Lo smishing"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q190",
+      "modulo": {
+        "id": "S40",
+        "titolo": "Federico Pereno - Principi di crittografia e crittanalisi- Attacchi alle password"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 23,
+      "fonte": {
+        "pagina": 84,
+        "numero": 10
+      },
+      "domanda": "Quale tool può essere usato in un attacco di credential stuffing?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "John the Ripper"
+        },
+        {
+          "id": "B",
+          "testo": "SHARD"
+        },
+        {
+          "id": "C",
+          "testo": "hashcat"
+        },
+        {
+          "id": "D",
+          "testo": "Cain&Abel"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q192",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 24,
+      "fonte": {
+        "pagina": 86,
+        "numero": 9
+      },
+      "domanda": "Quale è il funzionamento del cifrario a Blocchi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il cifrario a Blocchi trasforma blocchi di testo in chiaro della stessa lunghezza in blocchi di testo cifrato di 64 o 128 bit. La dimensione del blocco è il numero di bit del testo in chiaro che vengono criptati ad ogni passo dell’algoritmo"
+        },
+        {
+          "id": "B",
+          "testo": "Il cifrario a Blocchi trasforma un byte o un bit di testo in chiaro del messaggio alla volta."
+        },
+        {
+          "id": "C",
+          "testo": "Il cifrario a Blocchi trasforma tutto il blocco del messaggio A"
+        },
+        {
+          "id": "D",
+          "testo": "Il cifrario a Blocchi trasforma blocchi di testo in chiaro di differente lunghezza in blocchi di testo cifrato tutti di 32 bit. La dimensione del blocco varia in funzione del passo dell’algoritmo"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q193",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 24,
+      "fonte": {
+        "pagina": 86,
+        "numero": 10
+      },
+      "domanda": "Quale è il funzionamento del Cifrario a flusso?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il cifrario a flusso trasforma flussi di testo in chiaro della stessa lunghezza in blocchi di testo cifrato a di 64 o 128 bit"
+        },
+        {
+          "id": "B",
+          "testo": "Il cifrario a flusso trasforma il testo in chiaro considerando i caratteri che si trovano alla posizione dispari del flusso"
+        },
+        {
+          "id": "C",
+          "testo": "Il cifrario a flusso trasforma il testo in chiaro in un numero casuale di lunghezza fissa"
+        },
+        {
+          "id": "D",
+          "testo": "Il cifrario a flusso cripta un byte o un bit alla volta del messaggio. Funziona come un cifrario a blocchi in cui la lunghezza del blocco è 1 bit."
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q194",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 24,
+      "fonte": {
+        "pagina": 87,
+        "numero": 11
+      },
+      "domanda": "Quale è il funzionamento del Cifrario di Feistel?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il testo in chiaro viene tradotto in una sequenza di bit. Il metodo si articola in una serie di cicli che consistono nel dividere in due parti uguali il blocco da cifrare e nello scambiarli e uno dei due blocchi viene anche sottoposto a un misto di permutazioni e sostituzioni."
+        },
+        {
+          "id": "B",
+          "testo": "Il testo in chiaro viene diviso in due blocchi e vengono applicate un misto di permutazioni e sostituzioni."
+        },
+        {
+          "id": "C",
+          "testo": "Il testo in chiaro viene tradotto in una sequenza di bit casuali. Il metodo si articola in una serie di cicli di sostituzioni usando sempre la stessa chiave di cifratura."
+        },
+        {
+          "id": "D",
+          "testo": "ll testo in chiaro viene prodotto attraverso una operazione di rotazione ciclica a sinistra ed un’operazione di XOR tra il blocco di sinistra ed il blocco di destra."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q196",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 24,
+      "fonte": {
+        "pagina": 87,
+        "numero": 13
+      },
+      "domanda": "Da quante iterazioni è composto l’algoritmo DES?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "18"
+        },
+        {
+          "id": "B",
+          "testo": "15"
+        },
+        {
+          "id": "C",
+          "testo": "16"
+        },
+        {
+          "id": "D",
+          "testo": "2"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q198",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 25,
+      "fonte": {
+        "pagina": 88,
+        "numero": 15
+      },
+      "domanda": "Quali sono le operazioni di una generica singola iterazione del DES?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il blocco di 64 bit viene suddiviso in 2 blocchi di 32 bit (L e R) che vengono considerate 2 entità distinte. Il blocco di destra della fase precedente (R - prec) diventa quello di sinistra della fase successiva (L - next) mentre il blocco di sinistra della fase precedente (L - prec) diventa il blocco destro successivo (R - next)."
+        },
+        {
+          "id": "B",
+          "testo": "Il blocco di 64 bit viene suddiviso in 2 blocchi di 32 bit (L e R) che vengono considerate 2 entità distinte. Il blocco di destra della fase precedente (R - prec) diventa quello di sinistra della fase successiva (L - next) mentre il blocco di sinistra della fase precedente (L - prec) viene trasformato attraverso uno XOR con la parte destra (R- prec) dopo che alla stessa viene applicata una funzione di espansione a 48 bit, una sostituzione ed una permutazione per diventare il blocco destro successivo (R - next)."
+        },
+        {
+          "id": "C",
+          "testo": "ll blocco di 64 bit viene suddiviso in 2 blocchi di 32 bit (L e R) che vengono considerate 2 entità distinte. Il blocco di destra della fase precedente (R - prec) viene trasformato attraverso uno XOR con la parte sinistra (L- prec) e diventa quello di sinistra della fase successiva (L - next) mentre il blocco di sinistra della fase precedente (L - prec) diventa la parte destra della fase successiva (R- next)"
+        },
+        {
+          "id": "D",
+          "testo": "Il blocco di 64 bit viene suddiviso in 2 blocchi di 32 bit (L e R) che vengono considerate 2 entità distinte. Il blocco di destra della fase precedente (R - prec) diventa quello di sinistra della fase successiva (L - next) mentre il blocco di sinistra della fase precedente (L - prec) viene sostituito con la parte destra (R- prec) dopo che alla stessa viene applicata una funzione di espansione a 48 bit, una sostituzione ed una permutazione per diventare il blocco destro successivo (R - next)"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q200",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 25,
+      "fonte": {
+        "pagina": 89,
+        "numero": 17
+      },
+      "domanda": "Quale è lunghezza della chiave per ogni singola fase delle 16 che costituiscono il DES?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "48 bit"
+        },
+        {
+          "id": "B",
+          "testo": "56 bit"
+        },
+        {
+          "id": "C",
+          "testo": "64 bit"
+        },
+        {
+          "id": "D",
+          "testo": "32 bit"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q202",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 25,
+      "fonte": {
+        "pagina": 89,
+        "numero": 19
+      },
+      "domanda": "Quante iterazioni sono necessarie, nell’algoritmo Blowfish, per generare tutte le sottochiavi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "129 iterazioni"
+        },
+        {
+          "id": "B",
+          "testo": "577 iterazioni"
+        },
+        {
+          "id": "C",
+          "testo": "521 iterazioni"
+        },
+        {
+          "id": "D",
+          "testo": "247 iterazioni"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q205",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 26,
+      "fonte": {
+        "pagina": 90,
+        "numero": 22
+      },
+      "domanda": "Applicando l’algoritmo di Diffie-Hellman, dati g = 7 e p = 31 (pubblici), a = 5 individuato privatamente da Alice e b = 12 individuato privatamente da Bob, a quanto sarà uguale il valore di K?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "16"
+        },
+        {
+          "id": "B",
+          "testo": "1"
+        },
+        {
+          "id": "C",
+          "testo": "5"
+        },
+        {
+          "id": "D",
+          "testo": "31"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q207",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 26,
+      "fonte": {
+        "pagina": 90,
+        "numero": 24
+      },
+      "domanda": "Utilizzando l’algoritmo di generazione delle chiavi di RSA, dati p=7, q=13, a quanto corrispondono la chiave pubblica (n, e) e la chiave privata (n, d)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Pubblica: (91, 11) - Privata: (91, 59)"
+        },
+        {
+          "id": "B",
+          "testo": "Pubblica: (11, 91) - Privata: (59, 91)"
+        },
+        {
+          "id": "C",
+          "testo": "Pubblica: (91, 7) - Privata: (91, 13)"
+        },
+        {
+          "id": "D",
+          "testo": "Pubblica: (91, 29) - Privata: (91, 19)"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q209",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 26,
+      "fonte": {
+        "pagina": 91,
+        "numero": 27
+      },
+      "domanda": "Come funziona la Crittografia End-to-End?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La crittografia End-to-End prevede che solo chi ha generato le 2 chiavi pubblica e privata, matematicamente connesse tra loro, potrà decifrare un messaggio ricevuto che è stato cifrato da qualcun altro che ha usando per cifrarlo la sua chiave pubblica. Ovviamente con tale cifratura viene crittata anche l’intestazione del messaggio."
+        },
+        {
+          "id": "B",
+          "testo": "La crittografia End-to-End prevede che solo chi ha generato le 2 chiavi pubblica e privata, matematicamente connesse tra loro, potrà decifrare un messaggio ricevuto che è stato cifrato da qualcun altro che ha usando per cifrarlo la sua chiave pubblica. L’intestazione del messaggio però rimane in chiaro."
+        },
+        {
+          "id": "C",
+          "testo": "La crittografia End-to-End prevede che vi sia uno scambio tra mittente e destinatario, nel canale di comunicazione, di una chiave segreta, matematicamente complessa da calcolare e lunga quanto il messaggio da inviare. La trasmissione della chiave avviene con molti giorni di anticipo rispetto alla comunicazione. Il destinatario ricevuto il messaggio cifrato userà quindi questa chiave segreta per decifrare il messaggio. L’intestazione del messaggio però rimane in chiaro."
+        },
+        {
+          "id": "D",
+          "testo": "La crittografia End-to-End prevede che solo chi ha generato le 2 chiavi pubblica e privata, matematicamente connesse tra loro, potrà decifrare un messaggio ricevuto che è stato cifrato da qualcun altro che ha usando per cifrarlo la sua chiave privata. L’intestazione del messaggio però rimane in chiaro."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q210",
+      "modulo": {
+        "id": "S41",
+        "titolo": "Giuseppe Lamponi - Principi di crittografia e crittanalisi- Cybersicurezza e"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 27,
+      "fonte": {
+        "pagina": 91,
+        "numero": 28
+      },
+      "domanda": "Nella crittografica quantistica, come avviene lo scambio della chiave?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Utilizzando il principio di MAXWELL"
+        },
+        {
+          "id": "B",
+          "testo": "Utilizzando la fattorizzazione di numeri primi"
+        },
+        {
+          "id": "C",
+          "testo": "Utilizzando l’algoritmo di Diffie - Hellman"
+        },
+        {
+          "id": "D",
+          "testo": "Utilizzando i principi della polarizzazione dei fotoni permettendo l’identificazione della direzione"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q214",
+      "modulo": {
+        "id": "S42",
+        "titolo": "Vincenzo Acquaro -Digital Forensics- Strumenti giuridici, procedure,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 27,
+      "fonte": {
+        "pagina": 92,
+        "numero": 2
+      },
+      "domanda": "Quale tra i seguenti rappresenta un atto ripetibile (ex art. 359 c.p.p.)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Duplicazione dei dati da un Hard Disk su adeguato supporto e con strumenti opportuni"
+        },
+        {
+          "id": "B",
+          "testo": "Sfruttare una vulnerabilità per accedere ad un sistema informatico protetto"
+        },
+        {
+          "id": "C",
+          "testo": "Analisi live su dispositivo mobile"
+        },
+        {
+          "id": "D",
+          "testo": "Estrazione dei dati dalla memoria RAM"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q216",
+      "modulo": {
+        "id": "S42",
+        "titolo": "Vincenzo Acquaro -Digital Forensics- Strumenti giuridici, procedure,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 27,
+      "fonte": {
+        "pagina": 93,
+        "numero": 4
+      },
+      "domanda": "Cosa contiene l’immagine forense in formato grezzo (raw)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo i dati copiati bit a bit dal supporto sorgente"
+        },
+        {
+          "id": "B",
+          "testo": "Oltre ai dati, vi sono incorporate, ulteriori informazioni descrittive e di controllo dell’integrità"
+        },
+        {
+          "id": "C",
+          "testo": "I dati copiati e ulteriori informazioni aggiuntive, collocate in file separati"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q218",
+      "modulo": {
+        "id": "S42",
+        "titolo": "Vincenzo Acquaro -Digital Forensics- Strumenti giuridici, procedure,"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 27,
+      "fonte": {
+        "pagina": 93,
+        "numero": 9
+      },
+      "domanda": "Quali tra queste sono le funzionalità della piattaforma software Autopsy?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Timeline Analysis, Keyword Search"
+        },
+        {
+          "id": "B",
+          "testo": "Reverse engineering, disassembler, debugger"
+        },
+        {
+          "id": "C",
+          "testo": "STIX editor, Yara rule editor"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q220",
+      "modulo": {
+        "id": "S43",
+        "titolo": "Raffaele Garrisi -Digital Forensics- Analisi live post-mortem; mobile forencics;"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 28,
+      "fonte": {
+        "pagina": 94,
+        "numero": 2
+      },
+      "domanda": "LA ISO 27037 si occupa di:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Risk Management"
+        },
+        {
+          "id": "B",
+          "testo": "Vulnerability Assessment"
+        },
+        {
+          "id": "C",
+          "testo": "Acquisizioni Forensi"
+        },
+        {
+          "id": "D",
+          "testo": "Certificazioni"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q222",
+      "modulo": {
+        "id": "S43",
+        "titolo": "Raffaele Garrisi -Digital Forensics- Analisi live post-mortem; mobile forencics;"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 28,
+      "fonte": {
+        "pagina": 94,
+        "numero": 5
+      },
+      "domanda": "Cosa significa A.F.U.?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "After First Unlock"
+        },
+        {
+          "id": "B",
+          "testo": "After File Unlock"
+        },
+        {
+          "id": "C",
+          "testo": "After Front Unlock"
+        },
+        {
+          "id": "D",
+          "testo": "After Fase Unlock"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q224",
+      "modulo": {
+        "id": "S43",
+        "titolo": "Raffaele Garrisi -Digital Forensics- Analisi live post-mortem; mobile forencics;"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 28,
+      "fonte": {
+        "pagina": 95,
+        "numero": 7
+      },
+      "domanda": "Cosa significa F.B.E.?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "File Blue Encryption"
+        },
+        {
+          "id": "B",
+          "testo": "File Bond Encryption"
+        },
+        {
+          "id": "C",
+          "testo": "File Bored Encryption"
+        },
+        {
+          "id": "D",
+          "testo": "File Based Encryption"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q226",
+      "modulo": {
+        "id": "S43",
+        "titolo": "Raffaele Garrisi -Digital Forensics- Analisi live post-mortem; mobile forencics;"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 28,
+      "fonte": {
+        "pagina": 95,
+        "numero": 9
+      },
+      "domanda": "In riferimento al Cloud, cosa è un IaaS (Infrastructure as a Service)",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "accesso on-demand a risorse informatiche fondamentali, come server virtuali, storage, reti e sistemi operativi, ospitati nell'infrastruttura del fornitore di cloud"
+        },
+        {
+          "id": "B",
+          "testo": "un ambiente completo per sviluppare, eseguire e gestire applicazioni."
+        },
+        {
+          "id": "C",
+          "testo": "un accesso alla rete internet"
+        },
+        {
+          "id": "D",
+          "testo": "gli utenti accedono ad applicazioni software complete che sono ospitate e gestite su server remoti di un fornitore di cloud"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q228",
+      "modulo": {
+        "id": "S44",
+        "titolo": "Silvano Piergrossi -Digital Forensics-Principali Tecnologie Tools e modalità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 29,
+      "fonte": {
+        "pagina": 96,
+        "numero": 6
+      },
+      "domanda": "Autopsy è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "un interfaccia grafica verso i comandi dello Sleuth Kit che consente di condurre un analisi forense;"
+        },
+        {
+          "id": "B",
+          "testo": "un software utilizzato per eseguire il wipe di un dispositivo;"
+        },
+        {
+          "id": "C",
+          "testo": "una distribuzione Linux;"
+        },
+        {
+          "id": "D",
+          "testo": "Un algoritmo che mappa una stringa di lunghezza arbitraria in una stringa di lunghezza predefinita;"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q230",
+      "modulo": {
+        "id": "S44",
+        "titolo": "Silvano Piergrossi -Digital Forensics-Principali Tecnologie Tools e modalità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 29,
+      "fonte": {
+        "pagina": 97,
+        "numero": 9
+      },
+      "domanda": "La formattazione ed il wipe di un disco:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "permettono la cancellazione definitiva di un file dal proprio computer;"
+        },
+        {
+          "id": "B",
+          "testo": "Sono tecniche di cancellazione dati differenti; con il Wipe è possibile cancellare tutti i dati del disco e impedire il recupero di tali dati mentre con la formattazione è ancora possibile recuperare il contenuto;"
+        },
+        {
+          "id": "C",
+          "testo": "Sono tecniche di cancellazione dati differenti; con la formattazione è possibile cancellare tutti i dati del disco e impedire il recupero di tali dati mentre con il Wipe è ancora"
+        },
+        {
+          "id": "D",
+          "testo": "Sono attività che vengono svolte nella fase iniziale di un'analisi forense;"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q232",
+      "modulo": {
+        "id": "S44",
+        "titolo": "Silvano Piergrossi -Digital Forensics-Principali Tecnologie Tools e modalità"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 29,
+      "fonte": {
+        "pagina": 97,
+        "numero": 12
+      },
+      "domanda": "Cellebrite UFED 4PC permette di:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Eseguire il chip off di un divice;"
+        },
+        {
+          "id": "B",
+          "testo": "Eseguire l’operazione di jtag;"
+        },
+        {
+          "id": "C",
+          "testo": "Effettutare il Physical Dump;"
+        },
+        {
+          "id": "D",
+          "testo": "Eseguire un wipe di un dispositivo;"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q233",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 29,
+      "fonte": {
+        "pagina": 98,
+        "numero": 1
+      },
+      "domanda": "Se si vuole ottenere informazioni circa le impostazioni del pc, dell’utente e sui programmi utilizzati, occorre analizzare:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "le partizioni,"
+        },
+        {
+          "id": "B",
+          "testo": "I files di registro;"
+        },
+        {
+          "id": "C",
+          "testo": "Il file system;"
+        },
+        {
+          "id": "D",
+          "testo": "I cluster non allocati."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q235",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 30,
+      "fonte": {
+        "pagina": 98,
+        "numero": 3
+      },
+      "domanda": "Se si vogliono ottenere informazioni sul tipo di S.O., sull’ultima scrittura sul disco e sul Time Zone impostato in un pc Windows, bisogna analizzare:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "la RAM acquisita;"
+        },
+        {
+          "id": "B",
+          "testo": "il file system;"
+        },
+        {
+          "id": "C",
+          "testo": "il file di registro SOFTWARE;"
+        },
+        {
+          "id": "D",
+          "testo": "le impostazioni di personalizzazione."
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q236",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 30,
+      "fonte": {
+        "pagina": 98,
+        "numero": 4
+      },
+      "domanda": "Il filesystem NTFS di Windows, memorizza i nomi file, directory, data di creazione/modifica e contenuto file:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "nella RAM;"
+        },
+        {
+          "id": "B",
+          "testo": "nella MFT (Master File Table);"
+        },
+        {
+          "id": "C",
+          "testo": "nei files di registro;"
+        },
+        {
+          "id": "D",
+          "testo": "nelle impostazioni utente."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q238",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 30,
+      "fonte": {
+        "pagina": 99,
+        "numero": 7
+      },
+      "domanda": "Quando gli accertamenti riguardano dispositivi, i cui supporti di memorizzazione possono essere soggetti a modificazione, l’attività delegata dovrebbe svolgersi secondo",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Art. 360 c.p.p. (Accertamento tecnico non ripetibile)"
+        },
+        {
+          "id": "B",
+          "testo": "Art. 359 c.p.p. (Accertamento tecnico ripetibile)"
+        },
+        {
+          "id": "C",
+          "testo": "Art. 354 c.p.p. (Accertamento urgente. Sequestro)"
+        },
+        {
+          "id": "D",
+          "testo": "Art. 223 disp.att.c.p.p. (Analisi di campioni e garanzie per l'interessato)"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q241",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 30,
+      "fonte": {
+        "pagina": 100,
+        "numero": 3
+      },
+      "domanda": "Cosa indica l’acronimo TTP",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il tempo di vita di un pacchetto TCP;"
+        },
+        {
+          "id": "B",
+          "testo": "Tattiche Tecniche e Procedure;"
+        },
+        {
+          "id": "C",
+          "testo": "Tipi di Tecniche e Procedure;"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q243",
+      "modulo": {
+        "id": "S45",
+        "titolo": "Francesco Bernardi, Massimo Consoletti -Digital Forensics- Laboratorio -"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 30,
+      "fonte": {
+        "pagina": 101,
+        "numero": 9
+      },
+      "domanda": "SQUID è?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Un Web Proxy Server;"
+        },
+        {
+          "id": "B",
+          "testo": "Un Web Application Firewall;"
+        },
+        {
+          "id": "C",
+          "testo": "Un tool di attacco;"
+        },
+        {
+          "id": "D",
+          "testo": "Un tool di forense per l’analisi del traffico di rete."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q245",
+      "modulo": {
+        "id": "S46",
+        "titolo": "Santo Mirabelli -Intelligenza artificiale per la cybersecurity-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 31,
+      "fonte": {
+        "pagina": 102,
+        "numero": 7
+      },
+      "domanda": "Secondo l’AI Act, un sistema di IA utilizzato per la selezione del personale (reclutamento) è generalmente considerato:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "A rischio nullo"
+        },
+        {
+          "id": "B",
+          "testo": "Ad alto rischio"
+        },
+        {
+          "id": "C",
+          "testo": "Sempre vietato"
+        },
+        {
+          "id": "D",
+          "testo": "Non regolato"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q247",
+      "modulo": {
+        "id": "S47",
+        "titolo": "Enrico Corsetti -Intelligenza artificiale per la cybersecurity-Intelligenza artificiale"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 31,
+      "fonte": {
+        "pagina": 103,
+        "numero": 1
+      },
+      "domanda": "COSA SI INTENDE PER SISTEMA DI INTELLIGENZA ARTIFICIALE?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "UN SISTEMA CAPACE DI ADEGUARSI NEL TEMPO IN MODO DA MIGLIORARE LE PROPRIE PERFORMANCE"
+        },
+        {
+          "id": "B",
+          "testo": "UN SISTEMA CHE DÀ RISPOSTE INTELLIGENTI"
+        },
+        {
+          "id": "C",
+          "testo": "UN SISTEMA CHE SIMULA UN ESSERE UMANO"
+        },
+        {
+          "id": "D",
+          "testo": "UN SISTEMA CHE RIFLETTE PRIMA DI RISPONDERE"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q249",
+      "modulo": {
+        "id": "S49",
+        "titolo": "Micaela Del Fabbro Arcopinto -Attività formative affini e integrative"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 31,
+      "fonte": {
+        "pagina": 106,
+        "numero": 4
+      },
+      "domanda": "Cosa definisce il modello di \"SOC Ibrido\" nella gestione della sicurezza operativa?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una combinazione di risorse interne all'azienda e supporto di un fornitore esterno (outsourcing)."
+        },
+        {
+          "id": "B",
+          "testo": "Un team che utilizza sia sistemi Windows che sistemi Linux."
+        },
+        {
+          "id": "C",
+          "testo": "Un sistema di monitoraggio che copre sia la sicurezza fisica che quella informatica."
+        },
+        {
+          "id": "D",
+          "testo": "Un ufficio che lavora solo durante l'orario d'ufficio ma usa strumenti automatizzati per la notte."
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q252",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 31,
+      "fonte": {
+        "pagina": 107,
+        "numero": 5
+      },
+      "domanda": "Quale tra le seguenti definizioni non è valida per la WBS?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Descrive processi per definire lo scopo del progetto e controllare il lavoro"
+        },
+        {
+          "id": "B",
+          "testo": "Contiene una lista grafica e gerarchica di tutto il lavoro che deve essere eseguito"
+        },
+        {
+          "id": "C",
+          "testo": "Può essere disegnata per fase di progetto ovvero per deliverable/prodotto"
+        },
+        {
+          "id": "D",
+          "testo": "È parte della baseline (dell’ambito) di progetto"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q253",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 32,
+      "fonte": {
+        "pagina": 107,
+        "numero": 6
+      },
+      "domanda": "Quali tra le seguenti sentenze è vera per quanto riguarda la WBS?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La WBS è sempre creata dal Committente e non si può modificare"
+        },
+        {
+          "id": "B",
+          "testo": "Ogni livello della WBS rappresenta una caratterista del prodotto da realizzare"
+        },
+        {
+          "id": "C",
+          "testo": "La WBS rappresenta tutto il lavoro che deve essere fatto nel progetto e solo quello"
+        },
+        {
+          "id": "D",
+          "testo": "La WBS è creata solo dallo sponsor di progetto e dagli stakeholders"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q256",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 32,
+      "fonte": {
+        "pagina": 108,
+        "numero": 9
+      },
+      "domanda": "Qual è la definizione corretta di Stakeholder di progetto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una persona o gruppo di persone con un interesse o preoccupazione sul progetto"
+        },
+        {
+          "id": "B",
+          "testo": "Persone o gruppo di enti/società che finanziano il progetto"
+        },
+        {
+          "id": "C",
+          "testo": "Per stakeholder di progetto si intende solo lo Sponsor e il Project manager"
+        },
+        {
+          "id": "D",
+          "testo": "Chiunque venga a conoscenza delle attività di progetto"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q258",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 32,
+      "fonte": {
+        "pagina": 108,
+        "numero": 11
+      },
+      "domanda": "Cosa rappresentano le milestone di progetto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Eventi importanti per il successo del progetto, usate come checkpoint dallo Sponsor"
+        },
+        {
+          "id": "B",
+          "testo": "Gli incontri pianificati inizialmente per il riesame dei requisiti di progetto"
+        },
+        {
+          "id": "C",
+          "testo": "I meeting di condivisione delle specifiche di progetto degli Stakeholder"
+        },
+        {
+          "id": "D",
+          "testo": "Intervalli di attività in cui occorre fornire allo Sponsor i Performance Report"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q259",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 32,
+      "fonte": {
+        "pagina": 108,
+        "numero": 13
+      },
+      "domanda": "Cosa rappresenta la WBS (Work Breakdown Structure)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una lista di tutte le attività progettuali finalizate alla realizzazione del prodotto"
+        },
+        {
+          "id": "B",
+          "testo": "Una rappresentazione grafica di tutto il lavoro di progetto che occorre eseguire"
+        },
+        {
+          "id": "C",
+          "testo": "Un documento che sintetizza i requisiti del prodotto"
+        },
+        {
+          "id": "D",
+          "testo": "La matrice di assegnazione delle responsabilità"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q261",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 32,
+      "fonte": {
+        "pagina": 109,
+        "numero": 15
+      },
+      "domanda": "Cosa si intende per triplo vincolo di progetto o “triangolo di ferro”?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La relazione tempi, costi e ambito"
+        },
+        {
+          "id": "B",
+          "testo": "La relazione tempi, costi e rischio"
+        },
+        {
+          "id": "C",
+          "testo": "La relazione rischi, risorse e tempi"
+        },
+        {
+          "id": "D",
+          "testo": "La relazione risorse, comunicazione e qualità"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q264",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 33,
+      "fonte": {
+        "pagina": 109,
+        "numero": 18
+      },
+      "domanda": "Qual è l’output principale del gruppo di processi di “Pianificazione”?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Project Management Plan (Piano di Gestione del Progetto)"
+        },
+        {
+          "id": "B",
+          "testo": "Cronoprogramma"
+        },
+        {
+          "id": "C",
+          "testo": "Piano dei Rischi"
+        },
+        {
+          "id": "D",
+          "testo": "WBS"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q265",
+      "modulo": {
+        "id": "S50",
+        "titolo": "Manuel Romoli-Attività formative affini e integrative-Project management"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 33,
+      "fonte": {
+        "pagina": 110,
+        "numero": 20
+      },
+      "domanda": "Qual è l’ordine esatto dei processi di Project Management?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Pianificazione, Monitoraggio & Controllo, Avvio, Esecuzione, Chiusura;"
+        },
+        {
+          "id": "B",
+          "testo": "Avvio, Pianificazione, Esecuzione, Chiusura, Monitoraggio & Controllo;"
+        },
+        {
+          "id": "C",
+          "testo": "Pianificazione, Monitoraggio & Controllo, Avvio, Esecuzione, Chiusura;"
+        },
+        {
+          "id": "D",
+          "testo": "Avvio, Pianificazione, Esecuzione, Monitoraggio & Controllo, Chiusura."
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q267",
+      "modulo": {
+        "id": "S51",
+        "titolo": "Roberto Camerinesi-Attività formative affini e integrative-Project work"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 33,
+      "fonte": {
+        "pagina": 110,
+        "numero": 3
+      },
+      "domanda": "Quale tra i seguenti comandi di Metasploit è corretto per impostare com payload di Meterpreter una reverse shell TCP su un sistema Microsoft Windows?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "o set payload windows/meterpreter/reverse_tcp"
+        },
+        {
+          "id": "B",
+          "testo": "o push meterpreter"
+        },
+        {
+          "id": "C",
+          "testo": "o set exploit/multi/handler"
+        },
+        {
+          "id": "D",
+          "testo": "o load payload/unix/meterpreter/reverse_tcp"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q269",
+      "modulo": {
+        "id": "S51",
+        "titolo": "Roberto Camerinesi-Attività formative affini e integrative-Project work"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 33,
+      "fonte": {
+        "pagina": 111,
+        "numero": 8
+      },
+      "domanda": "Secondo la definizione, gli \"Exploit Remoti\":",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Richiedono l’intervento degli utenti che eseguono operazioni sul PC."
+        },
+        {
+          "id": "B",
+          "testo": "Non richiedono l'interazione dell'utente e solitamente colpiscono servizi esposti in una rete informatica"
+        },
+        {
+          "id": "C",
+          "testo": "Agiscono come algoritmi di hashing per validare l'integrità dei file di configurazione locale"
+        },
+        {
+          "id": "D",
+          "testo": "Richiedono necessariamente la pre-installazione di un agent di monitoraggio SNMP con permessi di scrittura per la riuscita."
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q270",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 34,
+      "fonte": {
+        "pagina": 112,
+        "numero": 1
+      },
+      "domanda": "Quanti sono i prinicìpi per il corretto svolgimento di un audit?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "10"
+        },
+        {
+          "id": "B",
+          "testo": "7"
+        },
+        {
+          "id": "C",
+          "testo": "5"
+        },
+        {
+          "id": "D",
+          "testo": "8"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q272",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 34,
+      "fonte": {
+        "pagina": 112,
+        "numero": 3
+      },
+      "domanda": "Cosa si intende per audit di terza parte?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Audit a una terza parte interessata (es. audit al fornitore)"
+        },
+        {
+          "id": "B",
+          "testo": "Audit interno"
+        },
+        {
+          "id": "C",
+          "testo": "Audit dell'Ente di Certificazione e/o di Accreditamento"
+        },
+        {
+          "id": "D",
+          "testo": "Audit intrecciato"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q275",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 34,
+      "fonte": {
+        "pagina": 112,
+        "numero": 6
+      },
+      "domanda": "Qual è l'obiettivo principale della ISO 17021",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fornire linee guida per la formazione degli auditor."
+        },
+        {
+          "id": "B",
+          "testo": "Fornire metodi di audit per i sistemi di gestione ambientale."
+        },
+        {
+          "id": "C",
+          "testo": "Stabilire i requisiti per gli organismi che forniscono certificazione dei sistemi di gestione."
+        },
+        {
+          "id": "D",
+          "testo": "Stabilire i requisiti per la gestione dei laboratori di prova"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q276",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 34,
+      "fonte": {
+        "pagina": 113,
+        "numero": 7
+      },
+      "domanda": "La ISO 17021 richiede che un organismo di certificazione effettui quale attività per mantenere la validità della certificazione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo un audit iniziale"
+        },
+        {
+          "id": "B",
+          "testo": "Audit di sorveglianza periodici"
+        },
+        {
+          "id": "C",
+          "testo": "Audit ogni 5 anni"
+        },
+        {
+          "id": "D",
+          "testo": "Rappoorti di audit"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q279",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 34,
+      "fonte": {
+        "pagina": 114,
+        "numero": 13
+      },
+      "domanda": "Il top management deve",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dare sostegno al SGSI"
+        },
+        {
+          "id": "B",
+          "testo": "Effettuare l’analisi dei rischi"
+        },
+        {
+          "id": "C",
+          "testo": "Essere presente durante tutte le fasi dell’audit"
+        },
+        {
+          "id": "D",
+          "testo": "Andare a pranzo con gli auditor"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q280",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 35,
+      "fonte": {
+        "pagina": 114,
+        "numero": 14
+      },
+      "domanda": "I controlli dell’annex A",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono esaustivi"
+        },
+        {
+          "id": "B",
+          "testo": "Devono essere tutti inclusi"
+        },
+        {
+          "id": "C",
+          "testo": "Devono essere esclusi solo se l'auditor dà il suo consenso"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q282",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 35,
+      "fonte": {
+        "pagina": 114,
+        "numero": 16
+      },
+      "domanda": "La Politica del Sistema di Gestione per la Sicurezza delle informazioni:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "deve essere resa nota a tutte le parti interessate"
+        },
+        {
+          "id": "B",
+          "testo": "deve essere appesa in bacheca"
+        },
+        {
+          "id": "C",
+          "testo": "va comunicata solo ai dipendenti"
+        },
+        {
+          "id": "D",
+          "testo": "deve essere approvata dal Responsabile del Sistema di Gestione per la Sicurezza delle Informazioni"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q285",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 35,
+      "fonte": {
+        "pagina": 115,
+        "numero": 19
+      },
+      "domanda": "Gli obiettivi di un Sistema di Gestione per la sicurezza delle Informazioni devono essere:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Misurabili (se possibili)"
+        },
+        {
+          "id": "B",
+          "testo": "Essere coerenti con il business aziendale"
+        },
+        {
+          "id": "C",
+          "testo": "Essere disponibili come informazioni documentate"
+        },
+        {
+          "id": "D",
+          "testo": "Tutte le risposte precendenti sono corrette"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q287",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 35,
+      "fonte": {
+        "pagina": 115,
+        "numero": 22
+      },
+      "domanda": "Cosa chiede il capitolo 8 della ISO/IEC 27001:2022",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Scrivere la Politica per la sicurezza delle informazioni"
+        },
+        {
+          "id": "B",
+          "testo": "Definire il campo di applicazione"
+        },
+        {
+          "id": "C",
+          "testo": "Fare l'Analisi del Rischio"
+        },
+        {
+          "id": "D",
+          "testo": "Fare l'audit interno"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q289",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 35,
+      "fonte": {
+        "pagina": 116,
+        "numero": 27
+      },
+      "domanda": "Nel momento in cui un’organizzazione decide di certificare il proprio sistema di gestione per la Sicurezza delle Informazioni:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Deve richiedere ad un ente accreditato tutte le attività di audit, incluso l’audit interno"
+        },
+        {
+          "id": "B",
+          "testo": "Non necessità delle attività di audit interno in quanto ha un ente indipendente che verifica l’efficacia del Sistema di Gestione"
+        },
+        {
+          "id": "C",
+          "testo": "Deve effettuare almeno annualmente attività di audit sui fornitore (audit di seconda parte)"
+        },
+        {
+          "id": "D",
+          "testo": "Deve effettuare con cadenza periodica attività di audit sul SGSI (audit di prima parte)"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q291",
+      "modulo": {
+        "id": "S52",
+        "titolo": "Eleonora De Vecchi-Attività formative affini e integrative-Certificazione ISO"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 36,
+      "fonte": {
+        "pagina": 116,
+        "numero": 29
+      },
+      "domanda": "Da auditor come valuteresti la gestione delle risorse umane nell’ambito dei processi del SGSI",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Parlerei con tutto il personale"
+        },
+        {
+          "id": "B",
+          "testo": "Analizzerei tutti i processi"
+        },
+        {
+          "id": "C",
+          "testo": "Analizzerei solo il processo di entrata del dipendente"
+        },
+        {
+          "id": "D",
+          "testo": "Analizzerei il processo di entrata e uscita dei dipendenti"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q293",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 36,
+      "fonte": {
+        "pagina": 117,
+        "numero": 1
+      },
+      "domanda": "Cos’è la Sicurezza delle Informazioni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Conservazione della riservatezza, dell’integrità e della disponibilità delle informazioni: inoltre, possono essere coinvolte altre proprietà quali l’autenticità, la responsabilità, il non ripudio e l’affidabilità"
+        },
+        {
+          "id": "B",
+          "testo": "Conservazione della riservatezza, dell’integrità e della disponibilità delle informazioni: non include caratteristiche quali l’autenticità, la responsabilità, il non ripudio e l’affidabilità"
+        },
+        {
+          "id": "C",
+          "testo": "Conservazione della riservatezza, dell’integrità e della disponibilità delle informazioni su supporto cartaceo: inoltre, possono essere coinvolte altre proprietà quali l’autenticità, la responsabilità, il non ripudio e l’affidabilità"
+        },
+        {
+          "id": "D",
+          "testo": "Non esiste una definizione unica di Sicurezza delle Informazioni"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q295",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 36,
+      "fonte": {
+        "pagina": 118,
+        "numero": 6
+      },
+      "domanda": "Che cos’è la gestione del rischio",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È la metodologia adottata da una organizzazione per la valutazione del rischio"
+        },
+        {
+          "id": "B",
+          "testo": "L’insieme di identificazione, analisi e calcolo del rischio"
+        },
+        {
+          "id": "C",
+          "testo": "È il trattamento del rischio eseguito a fronte del calcolo del rischio residuo"
+        },
+        {
+          "id": "D",
+          "testo": "L’insieme di attività coordinate per dirigere e controllare la gestione del rischio di un'organizzazione"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q297",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 36,
+      "fonte": {
+        "pagina": 118,
+        "numero": 8
+      },
+      "domanda": "Quali sono le attività per la Gestione del rischio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Definizione del contesto, valutazione del rischio, trattamento del rischio, monitoraggio del rischio e comunicazione"
+        },
+        {
+          "id": "B",
+          "testo": "Definizione del contesto, trattamento del rischio, monitoraggio del rischio e comunicazione"
+        },
+        {
+          "id": "C",
+          "testo": "Definizione del contesto, valutazione del rischio, monitoraggio del rischio e comunicazione"
+        },
+        {
+          "id": "D",
+          "testo": "Definizione del contesto, valutazione del rischio, trattamento del rischio, monitoraggio del rischio"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q298",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 37,
+      "fonte": {
+        "pagina": 119,
+        "numero": 9
+      },
+      "domanda": "Quali sono le diverse possibili modalità di trattamento del Rischio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il rischio non può essere trattato: è un valore puro che rimane in capo all’Organizzazione come responsabilità dell’Impresa"
+        },
+        {
+          "id": "B",
+          "testo": "Variazione ed Accettazione del Rischio"
+        },
+        {
+          "id": "C",
+          "testo": "Evitare il rischio o condividerlo"
+        },
+        {
+          "id": "D",
+          "testo": "L’insieme delle risposte B e C"
+        }
+      ],
+      "corretta": "D"
+    },
+    {
+      "id": "Q300",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 37,
+      "fonte": {
+        "pagina": 119,
+        "numero": 11
+      },
+      "domanda": "Definizione di evento",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fatto o avvenimento che già si è verificato o che può verificarsi"
+        },
+        {
+          "id": "B",
+          "testo": "Festa molto divertente organizzata dall’azienda, tipicamente nel periodo natalizio"
+        },
+        {
+          "id": "C",
+          "testo": "Accadimento o cambiamento di un particolare insieme di circostanze"
+        },
+        {
+          "id": "D",
+          "testo": "Effetto provocato dalla condotta del colpevole"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q302",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 37,
+      "fonte": {
+        "pagina": 120,
+        "numero": 13
+      },
+      "domanda": "Cosa sono i criteri di accettazione del rischio",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono i termini di riferimento rispetto ai quali viene valutata la significatività del rischio"
+        },
+        {
+          "id": "B",
+          "testo": "Sono i termini di riferimento per una decisione informata di assumersi un rischio particolare"
+        },
+        {
+          "id": "C",
+          "testo": "Sono i termini di riferimento che indicano il periodo temporale nel quale è possibile procedere all’accettazione del rischio"
+        },
+        {
+          "id": "D",
+          "testo": "Sono i termini di riferimento che indicano il periodo temporale nel quale è possibile procedere alla valutazione del rischio"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q305",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 37,
+      "fonte": {
+        "pagina": 121,
+        "numero": 18
+      },
+      "domanda": "La gestione del rischio è richiesta da",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Norme"
+        },
+        {
+          "id": "B",
+          "testo": "Standard"
+        },
+        {
+          "id": "C",
+          "testo": "Norme e standard"
+        },
+        {
+          "id": "D",
+          "testo": "Da nessuno"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q307",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 37,
+      "fonte": {
+        "pagina": 122,
+        "numero": 22
+      },
+      "domanda": "Il rischio residuo è",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il rischio calcolato considerando la presenza di eventuali contromisure"
+        },
+        {
+          "id": "B",
+          "testo": "Il rischio accettato dall’organizzazione"
+        },
+        {
+          "id": "C",
+          "testo": "Il rischio iniziale, che non tiene in considerazione l’eventuale presenza di contromisure"
+        },
+        {
+          "id": "D",
+          "testo": "Non esiste"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q309",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 38,
+      "fonte": {
+        "pagina": 122,
+        "numero": 25
+      },
+      "domanda": "L’Organizzazione X si occupa di servizi di sicurezza. In tale ambito ha eseguito il processo di Gestione del Rischio sul servizio SOC (Security Operation Center) definendo i seguenti criteri di accettazione del rischio: ● Impatti finanziari accettati sino a 5000 euro di perdite l’anno ● Impatti di non conformità normativa sino a 5000 euro l’anno I criteri così definiti debbono:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Essere approvati dal Top Management"
+        },
+        {
+          "id": "B",
+          "testo": "Essere approvati dal Responsabile del processo"
+        },
+        {
+          "id": "C",
+          "testo": "Essere condivisi con i clienti"
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q310",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 38,
+      "fonte": {
+        "pagina": 123,
+        "numero": 26
+      },
+      "domanda": "L’Organizzazione X si occupa di servizi di sicurezza. In tale ambito ha eseguito il processo di Gestione del Rischio sul servizio SOC (Security Operation Center) definendo i seguenti criterio: ● Criterio di accettazione del rischio residuo <= Basso ● Fasce del rischio: basso, medio-basso, medio, medio - alto, alto La valutazione del rischio ha evidenziato: ● Per 5 asset un rischio residuo medio ● Per 8 asset un rischio residuo basso ● Per 3 asset un rischio residuo alto La valutazione del rischio:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Non è stata ben condotta in quanto il rischio residuo non ha evidenziato asset relativi alle fasce di rischio medio-basso e medio-alto"
+        },
+        {
+          "id": "B",
+          "testo": "Non è stata ben condotta in quanto le numeriche del risultato del rischio residuo non sono omogenee"
+        },
+        {
+          "id": "C",
+          "testo": "Riporta i risultati delle analisi condotta"
+        },
+        {
+          "id": "D",
+          "testo": "Non è completa in quanto non riporta il fattore della media ponderata di rischio atteso"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q312",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 38,
+      "fonte": {
+        "pagina": 125,
+        "numero": 30
+      },
+      "domanda": "L’Organizzazione X si occupa di servizi di sicurezza. In tale ambito nel giugno 2025 ha eseguito il processo di Gestione del Rischio sul servizio SOC (Security Operation Center) definendo il seguente criterio di accettazione del rischio: ● Rischio residuo accettato <= Basso ● Fasce del rischio: basso, medio-basso, medio, medio - alto, alto La valutazione del rischio ha evidenziato: ● Per 5 asset un rischio residuo medio ● Per 3 asset un rischio residuo basso ● Per 8 asset un rischio residuo alto Nel dicembre 2025 uno degli asset oggetto di analisi, avente rischio residuo medio, è stato oggetto di un incidente che ha comportato l’interruzione per 2 ore del servizio SOC, superando il parametro MTPD definito per il servizio. In tale situazione l’Organizzazione X:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Non rivede la valutazione del rischio, essendo questa indifferente rispetto agli incidenti che si verificano"
+        },
+        {
+          "id": "B",
+          "testo": "Utilizza il documento di valutazione de rischio essendo fondamentale in quanto riporta le istruzioni per il ripristino del servizio a livelli ritenuti accettabili."
+        },
+        {
+          "id": "C",
+          "testo": "Deve rivedere il processo di gestione del rischio per considerare l’evento che si è verificato ed il relativo impatto realizzato."
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna delle precedenti"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q314",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 39,
+      "fonte": {
+        "pagina": 126,
+        "numero": 32
+      },
+      "domanda": "L’Organizzazione X si occupa di servizi di sicurezza. In tale ambito ha eseguito il processo di Gestione del Rischio sul servizio SOC (Security Operation Center) definendo i seguenti criterio: ● Criterio di accettazione del rischio residuo <= Basso ● Fasce del rischio: basso, medio-basso, medio, medio - alto, alto La valutazione del rischio ha evidenziato: ● Per 5 asset un rischio residuo medio ● Per 3 asset un rischio residuo basso ● Per 8 asset un rischio residuo alto L’organizzazione definisce dei piani di rientro su tutti gli asset con rischio residuo medio o alto per:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ridurre il rischio residuo allo 0%"
+        },
+        {
+          "id": "B",
+          "testo": "Ricondurre il rischio residuo entro i criteri di accettazione del rischio"
+        },
+        {
+          "id": "C",
+          "testo": "Ricondurre il rischio residuo medio ad un valore basso ed il rischio residuo alto ad un valore medio"
+        },
+        {
+          "id": "D",
+          "testo": "Ridurre la percentuale di accadimento degli eventi"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q316",
+      "modulo": {
+        "id": "S53",
+        "titolo": "Wilmana Malatesta-Riskmanagement-"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 39,
+      "fonte": {
+        "pagina": 127,
+        "numero": 38
+      },
+      "domanda": "RPO significa",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "maximum tolerable period of disruption"
+        },
+        {
+          "id": "B",
+          "testo": "recovery point objective"
+        },
+        {
+          "id": "C",
+          "testo": "recovery plan objective"
+        },
+        {
+          "id": "D",
+          "testo": "recovery time objective"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q319",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 39,
+      "fonte": {
+        "pagina": 127,
+        "numero": 1
+      },
+      "domanda": "Secondo Philip Kotler, il marketing consiste principalmente in:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Vendere il maggior numero possibile di prodotti"
+        },
+        {
+          "id": "B",
+          "testo": "Creare campagne pubblicitarie efficaci"
+        },
+        {
+          "id": "C",
+          "testo": "Individuare e soddisfare bisogni umani e sociali"
+        },
+        {
+          "id": "D",
+          "testo": "Ridurre i costi aziendali"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q321",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 39,
+      "fonte": {
+        "pagina": 128,
+        "numero": 6
+      },
+      "domanda": "La campagna “Share a Coke” di Coca-Cola è un esempio di:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Marketing 1.0"
+        },
+        {
+          "id": "B",
+          "testo": "Marketing 2.0"
+        },
+        {
+          "id": "C",
+          "testo": "Marketing 3.0"
+        },
+        {
+          "id": "D",
+          "testo": "Marketing industriale"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q323",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 40,
+      "fonte": {
+        "pagina": 128,
+        "numero": 8
+      },
+      "domanda": "Patagonia è un esempio di Marketing 3.0 perché:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Riduce i prezzi"
+        },
+        {
+          "id": "B",
+          "testo": "Punta solo sull’e-commerce"
+        },
+        {
+          "id": "C",
+          "testo": "Promuove sostenibilità e consumo responsabile"
+        },
+        {
+          "id": "D",
+          "testo": "Investe soprattutto in pubblicità TV"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q325",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 40,
+      "fonte": {
+        "pagina": 129,
+        "numero": 13
+      },
+      "domanda": "L’analisi PESTEL studia:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo i clienti"
+        },
+        {
+          "id": "B",
+          "testo": "Solo i concorrenti"
+        },
+        {
+          "id": "C",
+          "testo": "Il macroambiente"
+        },
+        {
+          "id": "D",
+          "testo": "Il bilancio aziendale"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q327",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 40,
+      "fonte": {
+        "pagina": 129,
+        "numero": 15
+      },
+      "domanda": "La SWOT serve a:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fare pubblicità"
+        },
+        {
+          "id": "B",
+          "testo": "Sintetizzare analisi interna ed esterna"
+        },
+        {
+          "id": "C",
+          "testo": "Calcolare il fatturato"
+        },
+        {
+          "id": "D",
+          "testo": "Definire il prezzo"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q329",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 40,
+      "fonte": {
+        "pagina": 130,
+        "numero": 18
+      },
+      "domanda": "Quale tra queste è una variabile psicografica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Età"
+        },
+        {
+          "id": "B",
+          "testo": "Reddito"
+        },
+        {
+          "id": "C",
+          "testo": "Stile di vita"
+        },
+        {
+          "id": "D",
+          "testo": "Area geografica"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q331",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 40,
+      "fonte": {
+        "pagina": 131,
+        "numero": 22
+      },
+      "domanda": "Una buyer persona è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una rappresentazione semi-fittizia del cliente ideale"
+        },
+        {
+          "id": "B",
+          "testo": "Un cliente reale specifico"
+        },
+        {
+          "id": "C",
+          "testo": "Un concorrente"
+        },
+        {
+          "id": "D",
+          "testo": "Un software CRM"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q333",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 41,
+      "fonte": {
+        "pagina": 131,
+        "numero": 25
+      },
+      "domanda": "La SWOT analizza:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fattori interni ed esterni"
+        },
+        {
+          "id": "B",
+          "testo": "Solo fattori interni"
+        },
+        {
+          "id": "C",
+          "testo": "Solo fattori esterni"
+        },
+        {
+          "id": "D",
+          "testo": "Solo la concorrenza"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q335",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 41,
+      "fonte": {
+        "pagina": 132,
+        "numero": 27
+      },
+      "domanda": "Nel Brand Positioning Statement (BPS), la formula base è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Target + Beneficio + Differenziazione"
+        },
+        {
+          "id": "B",
+          "testo": "Prezzo + Pubblicità"
+        },
+        {
+          "id": "C",
+          "testo": "SWOT + PESTEL"
+        },
+        {
+          "id": "D",
+          "testo": "Mission + Vision"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q337",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 41,
+      "fonte": {
+        "pagina": 133,
+        "numero": 32
+      },
+      "domanda": "Le 4P tradizionali del Marketing Mix sono:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Product, Price, Place, Promotion"
+        },
+        {
+          "id": "B",
+          "testo": "Product, Positioning, People, Price"
+        },
+        {
+          "id": "C",
+          "testo": "Product, Process, Promotion, Planning"
+        },
+        {
+          "id": "D",
+          "testo": "Price, People, Planning, Promotion"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q340",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "DIFFICILE / INSIDIOSA",
+      "pagina_pdf": 41,
+      "fonte": {
+        "pagina": 134,
+        "numero": 35
+      },
+      "domanda": "Nel caso di CrowdStrike, la dashboard di sicurezza rientra in:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Physical Evidence"
+        },
+        {
+          "id": "B",
+          "testo": "Price"
+        },
+        {
+          "id": "C",
+          "testo": "Promotion"
+        },
+        {
+          "id": "D",
+          "testo": "Place"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q341",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 41,
+      "fonte": {
+        "pagina": 135,
+        "numero": 38
+      },
+      "domanda": "L’approccio market driven prevede che:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Prima si analizza il mercato, poi si sviluppa il prodotto"
+        },
+        {
+          "id": "B",
+          "testo": "Prima si crea il prodotto, poi si cerca il mercato"
+        },
+        {
+          "id": "C",
+          "testo": "Si copia il competitor"
+        },
+        {
+          "id": "D",
+          "testo": "Si punta solo sulla promozione"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q343",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 42,
+      "fonte": {
+        "pagina": 135,
+        "numero": 40
+      },
+      "domanda": "Nel modello SMART, la “T” indica:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Time-based"
+        },
+        {
+          "id": "B",
+          "testo": "Targeted"
+        },
+        {
+          "id": "C",
+          "testo": "Technical"
+        },
+        {
+          "id": "D",
+          "testo": "Transparent"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q345",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 42,
+      "fonte": {
+        "pagina": 136,
+        "numero": 42
+      },
+      "domanda": "Nel funnel di vendita, l’obiettivo è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Trasformare un pubblico freddo in cliente"
+        },
+        {
+          "id": "B",
+          "testo": "Aumentare le impression"
+        },
+        {
+          "id": "C",
+          "testo": "Ridurre i costi pubblicitari"
+        },
+        {
+          "id": "D",
+          "testo": "Fare storytelling"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q347",
+      "modulo": {
+        "id": "S54",
+        "titolo": "Francesco Ferrarelli-Fondamenti di Marketing"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 42,
+      "fonte": {
+        "pagina": 138,
+        "numero": 50
+      },
+      "domanda": "Il primo step del personal branding è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Definire il proprio posizionamento"
+        },
+        {
+          "id": "B",
+          "testo": "Creare un logo personale"
+        },
+        {
+          "id": "C",
+          "testo": "Scegliere il colore del profilo"
+        },
+        {
+          "id": "D",
+          "testo": "Aprire un canale YouTube"
+        }
+      ],
+      "corretta": "A"
+    },
+    {
+      "id": "Q349",
+      "modulo": {
+        "id": "S55",
+        "titolo": "Daniele Coscarellai- Comunicazione Efficace-Comunicazione con il cliente"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 42,
+      "fonte": {
+        "pagina": 138,
+        "numero": 3
+      },
+      "domanda": "Qual è uno dei segreti di una presentazione",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Vestirsi bene"
+        },
+        {
+          "id": "B",
+          "testo": "Giocare con le parole"
+        },
+        {
+          "id": "C",
+          "testo": "Rendere la presentazione una storia"
+        },
+        {
+          "id": "D",
+          "testo": "Fare tanti esempi"
+        }
+      ],
+      "corretta": "C"
+    },
+    {
+      "id": "Q351",
+      "modulo": {
+        "id": "S57",
+        "titolo": "Cristiano Sprega-Sviluppo dell’imprenditorialità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 42,
+      "fonte": {
+        "pagina": 142,
+        "numero": 4
+      },
+      "domanda": "Cosa si intende per autoconsapevolezza?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Consapevolezza di ciò che gli altri pensano di noi"
+        },
+        {
+          "id": "B",
+          "testo": "Consapevolezza di possedere una mente in grado di pensare, emozionarsi, decidere e agire per risolvere problemi"
+        },
+        {
+          "id": "C",
+          "testo": "Capacità di autocritica"
+        },
+        {
+          "id": "D",
+          "testo": "Autoconsapevolezza è sinonimo di coscienza di esistere e di appartenere a un determinato ambiente"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q353",
+      "modulo": {
+        "id": "S57",
+        "titolo": "Cristiano Sprega-Sviluppo dell’imprenditorialità"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 43,
+      "fonte": {
+        "pagina": 143,
+        "numero": 8
+      },
+      "domanda": "Quale tra le seguenti affermazioni riferite all’utilizzo del curriculum non è corretta?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Se si hanno informazioni sul potenziale datore del lavoro è meglio personalizzare il curriculum interpretando le sue esigenze"
+        },
+        {
+          "id": "B",
+          "testo": "Per procurarsi colloqui di lavoro è opportuno non modificare mai il curriculum dimostrando coerenza e professionalità"
+        },
+        {
+          "id": "C",
+          "testo": "Il curriculum va aggiornato periodicamente inserendo i cambiamenti e reinviato a tutti i destinatari a cui lo abbiamo già mandato"
+        },
+        {
+          "id": "D",
+          "testo": "Il curriculum va inviato alle società specializzate nella ricerca di personale"
+        }
+      ],
+      "corretta": "B"
+    },
+    {
+      "id": "Q355",
+      "modulo": {
+        "id": "S58",
+        "titolo": "Silvano Piergrossi Sicurezza delle Reti -Architetture di Rete-Reti locali e Wan"
+      },
+      "difficolta": "MEDIA",
+      "pagina_pdf": 43,
+      "fonte": {
+        "pagina": 144,
+        "numero": 3
+      },
+      "domanda": "Qual è l’indirizzo di broadcast della rete 192.168.1.100/24?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "11000000.10101110.00000001.11111111;"
+        },
+        {
+          "id": "B",
+          "testo": "11000000.10101000.00000001.11111111;"
+        },
+        {
+          "id": "C",
+          "testo": "11001100.10101110.00000001.11111111;"
+        },
+        {
+          "id": "D",
+          "testo": "11000000.10101110.00110001.11111111;"
+        }
+      ],
+      "corretta": "B"
+    }
+  ]
+}
